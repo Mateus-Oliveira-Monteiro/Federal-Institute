@@ -30,7 +30,7 @@ public class ExercicioAdapter extends RecyclerView.Adapter<ExercicioAdapter.Exer
     @NonNull
     @Override
     public ExercicioViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View view = LayoutInflater.from(context).inflate(R.layout.item_planilha, parent, false);
+        View view = LayoutInflater.from(context).inflate(R.layout.activity_item_planilha, parent, false);
         return new ExercicioViewHolder(view);
     }
 
