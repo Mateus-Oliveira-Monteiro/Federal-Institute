@@ -169,5 +169,7 @@ mean perimeter (padrão: 91.97): 98.0
 ---
 
 **Autor**: Análise desenvolvida para atividade acadêmica
+
 **Data**: Setembro 2025
+
 **Objetivo**: Demonstrar aplicação de Machine Learning em diagnóstico médico
