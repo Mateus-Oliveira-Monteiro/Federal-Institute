@@ -1,0 +1,28 @@
+# Build e saída de compilação
+out/
+build/
+target/
+bin/
+obj/
+*.class
+*.exe
+*.pdb
+.gradle/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# IDEs e sistema
+.idea/
+.vscode/
+.vs/
+*.iml
+.DS_Store
+Thumbs.db
+local.properties
+
+# Credenciais
+.env
+*.env
+google-services.json
