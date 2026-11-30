@@ -1,16 +1,25 @@
-# clexi_roiale
+# Estudo de Flutter
 
-A new Flutter project.
+Primeiro contato com Flutter: app de uma tela construído com widgets Material.
 
-## Getting Started
+## Conceitos praticados
 
-This project is a starting point for a Flutter application.
+- Widgets *stateless* e *stateful*
+- Material Design
+- Estrutura de um projeto Flutter multiplataforma
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Dart · Flutter
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Como executar
+
+```bash
+flutter pub get
+flutter run
+```
+
+> Repositório original: [`Estudo-Flutter`](https://github.com/Mateus-Oliveira-Monteiro/Estudo-Flutter) (histórico de commits preservado aqui via `git subtree`).
+
+---
+[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)

@@ -263,3 +263,6 @@ Projeto educacional desenvolvido para fins acadêmicos.
 ## 👥 Autores
 
 Desenvolvido como material didático para ensino de Algoritmos Genéticos aplicados ao TSP.
+
+---
+[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)

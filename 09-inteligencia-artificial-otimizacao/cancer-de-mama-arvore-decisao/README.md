@@ -173,3 +173,6 @@ mean perimeter (padrão: 91.97): 98.0
 **Data**: Setembro 2025
 
 **Objetivo**: Demonstrar aplicação de Machine Learning em diagnóstico médico
+
+---
+[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)

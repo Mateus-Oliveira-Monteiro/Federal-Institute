@@ -53,3 +53,6 @@ Suponhamos que temos o **Aluno A** (Máquina 1 - IP `192.168.1.10`) e o **Aluno 
 - Clique em **Conectar**.
 
 Pronto! Agora as mensagens podem ser trocadas perfeitamente, usando UDP ou TCP de acordo com a seleção na interface gráfica. O comportamento será fluido em qualquer uma das opções.
+
+---
+[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)

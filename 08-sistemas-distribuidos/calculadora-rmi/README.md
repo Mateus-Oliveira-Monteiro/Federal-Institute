@@ -48,3 +48,6 @@ A interface gráfica da calculadora deverá abrir, e você poderá interagir com
 
 ## Considerações sobre a Interface Gráfica
 A interface foi construída seguindo uma estética estilo "Dark Mode" ou visual limpo e sem bordas (`flat design`), buscando simular as calculadoras nativas de sistemas operacionais modernos, mesmo usando recursos nativos limitados do Java Swing.
+
+---
+[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)

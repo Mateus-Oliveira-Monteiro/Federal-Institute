@@ -47,3 +47,6 @@ The following **diagram** illustrates an example of how the entities might be st
 - Thymeleaf  
 - Hibernate Validator  
 - H2 / MySQL
+
+---
+[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
