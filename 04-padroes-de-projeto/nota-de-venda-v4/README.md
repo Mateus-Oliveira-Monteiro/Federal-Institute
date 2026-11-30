@@ -25,7 +25,10 @@ classDiagram
     PaymentMethod <|.. CreditCard
     PaymentMethod <|.. DebitCard
     Inventory "1" *-- "*" InventoryItem
-    class PaymentMethod{ <<interface>> +calculate(valor) }
+    class PaymentMethod{
+        <<interface>>
+        +calculate(valor)
+    }
 ```
 
 ## Como executar

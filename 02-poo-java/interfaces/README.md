@@ -16,7 +16,10 @@ classDiagram
     AreaCalculavel <|.. Circulo
     AreaCalculavel <|.. Quadrado
     AreaCalculavel <|.. Retangulo
-    class AreaCalculavel{ <<interface>> +calculaArea() double }
+    class AreaCalculavel{
+        <<interface>>
+        +calculaArea() double
+    }
 ```
 
 ## Como executar

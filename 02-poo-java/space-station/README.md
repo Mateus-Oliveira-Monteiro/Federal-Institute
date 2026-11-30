@@ -25,9 +25,20 @@ classDiagram
     Missao --> Foguete
     Missao --> Investimento
     Astronauta ..> Oxigenio : aumenta consumo
-    class Pessoa{ <<abstract>> +nome +rg +dataNasc }
-    class Relatorio{ <<interface>> +fazerRelatorio(qtdLinhas) }
-    class Oxigenio{ -static consumo +quantidade }
+    class Pessoa{
+        <<abstract>>
+        +nome
+        +rg
+        +dataNasc
+    }
+    class Relatorio{
+        <<interface>>
+        +fazerRelatorio(qtdLinhas)
+    }
+    class Oxigenio{
+        -static consumo
+        +quantidade
+    }
 ```
 
 O diagrama UML original feito para a disciplina está em [`UML model.png`](UML%20model.png).

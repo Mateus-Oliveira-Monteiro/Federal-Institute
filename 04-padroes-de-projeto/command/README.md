@@ -21,7 +21,10 @@ classDiagram
     Room <|-- Bathroom
     Room <|-- LivingRoom
     House o-- Room
-    class Command{ <<interface>> +execute() }
+    class Command{
+        <<interface>>
+        +execute()
+    }
 ```
 
 ## Como executar

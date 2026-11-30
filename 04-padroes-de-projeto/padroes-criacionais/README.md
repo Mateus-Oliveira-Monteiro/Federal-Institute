@@ -28,7 +28,11 @@ classDiagram
     AsusManufacturer ..> AsusMonitor : cria
     MsiManufacturer ..> MsiGpu : cria
     MsiManufacturer ..> MsiMonitor : cria
-    class Company{ <<abstract>> +createGpu() +createMonitor() }
+    class Company{
+        <<abstract>>
+        +createGpu()
+        +createMonitor()
+    }
 ```
 
 ## Como executar

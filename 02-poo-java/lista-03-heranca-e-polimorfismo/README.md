@@ -23,10 +23,25 @@ classDiagram
     Conta <|-- ContaCorrente
     Conta <|-- ContaPoupanca
     Conta --> Cliente
-    class Pessoa{ +nome +cpf +mostra() }
-    class Funcionario{ +salario +getBonificacao() }
-    class Gerente{ +autentica(senha) }
-    class Conta{ #saldo -static totalDeContas +saca() +deposita() +atualiza(taxa) }
+    class Pessoa{
+        +nome
+        +cpf
+        +mostra()
+    }
+    class Funcionario{
+        +salario
+        +getBonificacao()
+    }
+    class Gerente{
+        +autentica(senha)
+    }
+    class Conta{
+        #saldo
+        -static totalDeContas
+        +saca()
+        +deposita()
+        +atualiza(taxa)
+    }
 ```
 
 ## Como executar

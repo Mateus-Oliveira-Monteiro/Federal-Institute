@@ -18,9 +18,22 @@ C# · .NET Framework · Windows Forms · MySQL
 ```mermaid
 erDiagram
     MESA ||--o{ RESERVA : recebe
-    MESA { int idMesa string tipo }
-    RESERVA { int idReserva string nome string sobrenome int quantidadePessoas int idMesa }
-    USUARIO { int idusuarios string usuario string senha_hash }
+    MESA {
+        int idMesa
+        string tipo
+    }
+    RESERVA {
+        int idReserva
+        string nome
+        string sobrenome
+        int quantidadePessoas
+        int idMesa
+    }
+    USUARIO {
+        int idusuarios
+        string usuario
+        string senha_hash
+    }
 ```
 
 ## Telas
