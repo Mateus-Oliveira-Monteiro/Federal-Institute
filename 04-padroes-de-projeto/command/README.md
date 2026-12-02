@@ -1,13 +1,13 @@
-# Padrão Command — Casa inteligente
+# Command pattern — Smart home
 
-Cômodos de uma casa recebem um comando (`SwitchLightsCommand`) e o executam sem conhecer o objeto que realiza a ação (`Light`).
+House rooms receive a command (`SwitchLightsCommand`) and execute it without knowing the object that performs the action (`Light`).
 
-## Conceitos praticados
+## Concepts practiced
 
-- Padrão comportamental **Command**
-- Desacoplamento entre quem invoca e quem executa
+- Behavioral pattern **Command**
+- Decoupling the invoker from the receiver
 
-## Tecnologias
+## Technologies
 
 Java
 
@@ -27,18 +27,18 @@ classDiagram
     }
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
-> Repositório original: [`Command-Design`](https://github.com/Mateus-Oliveira-Monteiro/Command-Design) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Command-Design`](https://github.com/Mateus-Oliveira-Monteiro/Command-Design) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

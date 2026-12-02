@@ -1,41 +1,41 @@
-# Lista 01 — Vetores e funções em C
+# List 01 — Arrays and functions in C
 
-Doze exercícios introdutórios de C sobre leitura de dados, vetores, funções e manipulação de strings.
+Twelve introductory C exercises on reading input, arrays, functions and string manipulation.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Entrada e saída com `scanf`/`printf`
-- Vetores e passagem de vetores para funções
-- Busca linear, maior/menor valor, contagem de ímpares
-- Geração de números aleatórios (simulação de dados)
-- Strings: DNA complementar e decodificação de mensagem criptografada
+- Input and output with `scanf`/`printf`
+- Arrays and passing arrays to functions
+- Linear search, max/min value, counting odd numbers
+- Random number generation (dice simulation)
+- Strings: complementary DNA strand and decoding an encrypted message
 
-## Tecnologias
+## Technologies
 
 C
 
-## Exercícios
+## Exercises
 
-| # | Enunciado resumido |
+| # | Short description |
 |---|---|
-| 01 | Soma dos N valores de um vetor (função `somar`) |
-| 02 / 03 | Menor e maior valor de um vetor |
-| 04 | Quantidade de números ímpares |
-| 05 / 06 | Busca de um valor no vetor e sua posição |
-| 07 | Operação entre vetores gerando um vetor resultante |
-| 08 | Simulação de lançamentos de dado e frequência de cada face |
-| 09 | Processamento de string |
-| 10 | Fita de DNA complementar (A↔T, C↔G) |
-| 11 | Média final de notas |
-| 12 | Decodificação de mensagem criptografada |
+| 01 | Sum of the N values of an array (`somar` function) |
+| 02 / 03 | Smallest and largest value of an array |
+| 04 | Number of odd values |
+| 05 / 06 | Searching a value in the array and its position |
+| 07 | Operation between arrays producing a result array |
+| 08 | Dice roll simulation and frequency of each face |
+| 09 | String processing |
+| 10 | Complementary DNA strand (A↔T, C↔G) |
+| 11 | Final grade average |
+| 12 | Decoding an encrypted message |
 
-## Como executar
+## How to run
 
 ```bash
 gcc "Exercise 01.c" -o ex01 && ./ex01
 ```
 
-Cada arquivo `.c` é um programa independente.
+Each `.c` file is a standalone program.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

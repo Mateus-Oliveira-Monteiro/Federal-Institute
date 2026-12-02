@@ -1,8 +1,8 @@
-# 🎓 Sistemas de Informação — Trabalhos acadêmicos
+# 🎓 Information Systems — Academic work
 
-Todos os trabalhos, listas de exercícios e projetos das disciplinas do curso de **Sistemas de Informação no IF Sul de Minas (campus Machado)**, junto com alguns projetos de estudo anteriores. Estão organizados por área de conhecimento.
+All assignments, exercise lists and projects from my **Information Systems** degree at **IF Sul de Minas (Machado campus)**, plus a few earlier study projects, organized by field.
 
-São **52 projetos** em 9 áreas. Cada pasta tem um README explicando o que foi estudado, os conceitos aplicados, diagramas e como executar.
+There are **52 projects** across 9 areas. Each folder has a README explaining what was studied, the concepts applied, diagrams and how to run it.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
@@ -17,64 +17,64 @@ São **52 projetos** em 9 áreas. Cada pasta tem um README explicando o que foi 
 
 ---
 
-## 🗺️ Mapa das áreas
+## 🗺️ Map of areas
 
 ```mermaid
 mindmap
-  root((Sistemas de<br/>Informação))
-    01 Fundamentos
-      C: vetores e matrizes
-      C#: structs e listas
-    02 POO
-      Herança e polimorfismo
-      Interfaces e exceções
-    03 Algoritmos e ED
-      Ordenação
-      Lista ligada e fila circular
+  root((Information<br/>Systems))
+    01 Fundamentals
+      C: arrays and matrices
+      C#: structs and lists
+    02 OOP
+      Inheritance and polymorphism
+      Interfaces and exceptions
+    03 Algorithms and DS
+      Sorting
+      Linked list and circular queue
       Backtracking
-    04 Padrões de projeto
-      GoF criacionais
+    04 Design patterns
+      GoF creational
       Command
       GRASP
     05 Web
-      HTML, CSS e JS
-      Servlets, JSP e DAO
+      HTML, CSS and JS
+      Servlets, JSP and DAO
       Spring Boot
     06 Mobile
-      Android nativo
+      Native Android
       Flutter
-    07 Desktop e BD
+    07 Desktop and DB
       Windows Forms
       MySQL
-    08 Sistemas distribuídos
-      Threads e semáforos
-      UDP, TCP e Multicast
-      RMI e serialização
-    09 IA e otimização
-      Algoritmo genético
-      Árvore de decisão
+    08 Distributed systems
+      Threads and semaphores
+      UDP, TCP and Multicast
+      RMI and serialization
+    09 AI and optimization
+      Genetic algorithm
+      Decision tree
       TensorFlow.js
 ```
 
-## 📂 Áreas
+## 📂 Areas
 
-| # | Área | Projetos | Principais tecnologias |
+| # | Area | Projects | Main technologies |
 |---|---|:---:|---|
-| 01 | [Fundamentos de programação](01-fundamentos-de-programacao) | 4 | C, C# |
-| 02 | [Programação orientada a objetos](02-poo-java) | 7 | Java, Swing, UML |
-| 03 | [Algoritmos e estruturas de dados](03-algoritmos-estruturas-de-dados) | 5 | Java, C#, JavaScript |
-| 04 | [Padrões de projeto e GRASP](04-padroes-de-projeto) | 6 | Java |
-| 05 | [Desenvolvimento web](05-desenvolvimento-web) | 15 | HTML/CSS/JS, React, Servlet/JSP, Spring Boot, MySQL |
-| 06 | [Desenvolvimento mobile](06-desenvolvimento-mobile) | 4 | Android (Java), SQLite, Flutter |
-| 07 | [Desktop e banco de dados](07-desktop-csharp-banco-de-dados) | 2 | C#, Windows Forms, MySQL |
-| 08 | [Sistemas distribuídos](08-sistemas-distribuidos) | 6 | Java Sockets, RMI, Protobuf, Avro |
-| 09 | [IA e otimização](09-inteligencia-artificial-otimizacao) | 3 | Python, scikit-learn, TensorFlow.js |
+| 01 | [Programming fundamentals](01-fundamentos-de-programacao) | 4 | C, C# |
+| 02 | [Object-oriented programming](02-poo-java) | 7 | Java, Swing, UML |
+| 03 | [Algorithms and data structures](03-algoritmos-estruturas-de-dados) | 5 | Java, C#, JavaScript |
+| 04 | [Design patterns and GRASP](04-padroes-de-projeto) | 6 | Java |
+| 05 | [Web development](05-desenvolvimento-web) | 15 | HTML/CSS/JS, React, Servlet/JSP, Spring Boot, MySQL |
+| 06 | [Mobile development](06-desenvolvimento-mobile) | 4 | Android (Java), SQLite, Flutter |
+| 07 | [Desktop and databases](07-desktop-csharp-banco-de-dados) | 2 | C#, Windows Forms, MySQL |
+| 08 | [Distributed systems](08-sistemas-distribuidos) | 6 | Java Sockets, RMI, Protobuf, Avro |
+| 09 | [AI and optimization](09-inteligencia-artificial-otimizacao) | 3 | Python, scikit-learn, TensorFlow.js |
 
-## 📊 Linhas de código por linguagem
+## 📊 Lines of code by language
 
 ```mermaid
 pie showData
-    title Linhas de código (sem arquivos gerados)
+    title Lines of code (excluding generated files)
     "Java" : 14571
     "CSS" : 3949
     "C#" : 1748
@@ -85,33 +85,33 @@ pie showData
     "Dart" : 197
 ```
 
-## 🕒 Linha do tempo
+## 🕒 Timeline
 
 ```mermaid
 timeline
-    title Evolução dos estudos
-    2022 : Primeiro site (HTML e CSS)
-    2023 : Lógica em C : Sistemas de cadastro em C# : AlMossar (C# + MySQL)
-    2024 : POO em Java : Estruturas de dados (lista ligada, fila circular) : GRASP e nota de venda : Front-end
-    2025 : Padrões GoF : Servlets, JSP e DAO : Spring Boot : Android e Flutter : Árvore de decisão
-    2026 : Sistemas distribuídos (UDP, TCP, Multicast, RMI) : Visão computacional no navegador : Algoritmo genético
+    title How my studies evolved
+    2022 : First website (HTML and CSS)
+    2023 : Logic in C : Registration systems in C# : AlMossar (C# + MySQL)
+    2024 : OOP in Java : Data structures (linked list, circular queue) : GRASP and bill of sale : Front-end
+    2025 : GoF patterns : Servlets, JSP and DAO : Spring Boot : Android and Flutter : Decision tree
+    2026 : Distributed systems (UDP, TCP, Multicast, RMI) : In-browser computer vision : Genetic algorithm
 ```
 
-## ⭐ Projetos completos em repositórios próprios
+## ⭐ Full projects in their own repositories
 
-Os projetos maiores ficam em repositórios separados, com documentação própria:
+The larger projects live in separate repositories with their own documentation:
 
-| Projeto | Resumo |
+| Project | Summary |
 |---|---|
-| [Nuclei-Segmentation-AI](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI) · [Front](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI-Front) | Segmentação de núcleos celulares com StarDist, API Flask, React e Azure |
-| [adult-income-classificacao](https://github.com/Mateus-Oliveira-Monteiro/adult-income-classificacao) | 6 algoritmos × 3 configurações, CV 10-fold e testes estatísticos |
-| [knapsack_heuristics](https://github.com/Mateus-Oliveira-Monteiro/knapsack_heuristics) | Problema da mochila com ILS, Busca Tabu e Algoritmo Genético |
-| [tp-ceap-anomalias](https://github.com/Mateus-Oliveira-Monteiro/tp-ceap-anomalias) | Detecção de anomalias nos gastos da Cota Parlamentar |
-| [php-space-station](https://github.com/Mateus-Oliveira-Monteiro/php-space-station) | CRUD em PHP + MySQL conteinerizado com Docker Compose |
-| [Flowers](https://github.com/Mateus-Oliveira-Monteiro/Flowers) | Irrigação IoT com ESP8266, Firebase, Flutter e Gemini |
-| [App_Clima_Back](https://github.com/Mateus-Oliveira-Monteiro/App_Clima_Back) · [Front](https://github.com/Mateus-Oliveira-Monteiro/App_Clima_Front) | Previsão do tempo: Java como BFF da API XML do INPE + React |
-| [U_train_v2](https://github.com/Mateus-Oliveira-Monteiro/U_train_v2) | App Android de treinos em equipe consumindo a API Wger |
+| [Nuclei-Segmentation-AI](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI) · [Front](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI-Front) | Cell nuclei segmentation with StarDist, Flask API, React and Azure |
+| [adult-income-classificacao](https://github.com/Mateus-Oliveira-Monteiro/adult-income-classificacao) | 6 algorithms × 3 configurations, 10-fold CV and statistical tests |
+| [knapsack_heuristics](https://github.com/Mateus-Oliveira-Monteiro/knapsack_heuristics) | Knapsack problem with ILS, Tabu Search and a Genetic Algorithm |
+| [tp-ceap-anomalias](https://github.com/Mateus-Oliveira-Monteiro/tp-ceap-anomalias) | Anomaly detection in Brazilian congressional expense reimbursements |
+| [php-space-station](https://github.com/Mateus-Oliveira-Monteiro/php-space-station) | PHP + MySQL CRUD containerized with Docker Compose |
+| [Flowers](https://github.com/Mateus-Oliveira-Monteiro/Flowers) | IoT irrigation with ESP8266, Firebase, Flutter and Gemini |
+| [App_Clima_Back](https://github.com/Mateus-Oliveira-Monteiro/App_Clima_Back) · [Front](https://github.com/Mateus-Oliveira-Monteiro/App_Clima_Front) | Weather forecast: Java BFF for INPE's XML API + React |
+| [U_train_v2](https://github.com/Mateus-Oliveira-Monteiro/U_train_v2) | Team Android workout app consuming the Wger API |
 
-## ℹ️ Sobre esta organização
+## ℹ️ About this organization
 
-Cada projeto veio do seu repositório original via `git subtree`, então **o histórico de commits foi preservado** (`git log -- <pasta>` mostra a história de cada um). Arquivos de build (`out/`, `build/`, `target/`, `.class`) e de IDE foram removidos e passam a ser ignorados pelo [`.gitignore`](.gitignore).
+Each project was imported from its original repository with `git subtree`, so **its commit history is preserved** (`git log -- <folder>` shows each one's history). Build output (`out/`, `build/`, `target/`, `.class`) and IDE files were removed and are now ignored by [`.gitignore`](.gitignore).

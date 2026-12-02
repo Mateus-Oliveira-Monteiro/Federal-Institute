@@ -1,24 +1,24 @@
-# Estudos de JavaScript
+# JavaScript studies
 
-Quatro mini-aplicações para praticar JavaScript no navegador.
+Four mini-apps to practice JavaScript in the browser.
 
-## Conceitos praticados
+## Concepts practiced
 
-- `analisador-de-numeros`: lista de números, soma, média, maior e menor
-- `contador-de-numeros`: contagem com início, fim e passo
-- `hora-do-dia`: muda a imagem e a cor conforme o horário
-- `tabuada`: gera a tabuada dinamicamente
-- Manipulação do DOM e eventos
+- `analisador-de-numeros`: list of numbers, sum, average, largest and smallest
+- `contador-de-numeros`: counting with start, end and step
+- `hora-do-dia`: changes image and color based on the time of day
+- `tabuada`: generates a multiplication table dynamically
+- DOM manipulation and events
 
-## Tecnologias
+## Technologies
 
 JavaScript · HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`estudoJavascript`](https://github.com/Mateus-Oliveira-Monteiro/estudoJavascript) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`estudoJavascript`](https://github.com/Mateus-Oliveira-Monteiro/estudoJavascript) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

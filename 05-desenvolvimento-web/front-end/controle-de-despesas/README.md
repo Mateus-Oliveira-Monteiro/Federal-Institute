@@ -1,22 +1,22 @@
-# Controle financeiro
+# Expense tracker
 
-Aplicação de controle de receitas e despesas com saldo calculado automaticamente.
+Income and expense tracking app with an automatically calculated balance.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Manipulação do DOM
-- Persistência no navegador com `localStorage`
-- Cálculo de entradas, saídas e saldo
+- DOM manipulation
+- Browser persistence with `localStorage`
+- Calculating income, expenses and balance
 
-## Tecnologias
+## Technologies
 
 JavaScript · HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`Calculadora_despesas`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora_despesas) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Calculadora_despesas`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora_despesas) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

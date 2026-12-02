@@ -1,21 +1,21 @@
-# Seletores CSS
+# CSS selectors
 
-Página de exercício para praticar os tipos de seletores CSS.
+Exercise page to practice the different kinds of CSS selectors.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Seletores de tipo, classe, id, atributo, descendente e pseudo-classes
-- Especificidade e cascata
+- Type, class, id, attribute, descendant selectors and pseudo-classes
+- Specificity and the cascade
 
-## Tecnologias
+## Technologies
 
 HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`seletores-css`](https://github.com/Mateus-Oliveira-Monteiro/seletores-css) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`seletores-css`](https://github.com/Mateus-Oliveira-Monteiro/seletores-css) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

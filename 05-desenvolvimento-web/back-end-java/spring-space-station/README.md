@@ -23,9 +23,9 @@ The following **diagram** illustrates an example of how the entities might be st
 <img src="https://github.com/user-attachments/assets/2d700cba-265e-4059-90b2-89d098736ce0" width="500" height="500"/>
 
 > Entities used in the example:
-> - `Estações`: references both `User` and `Empresa`
+> - `Estações` (stations): references both `User` and `Empresa`
 > - `User`: has attributes like name, gender, address, and email
-> - `Empresa`: includes name, CNPJ, and number of employees
+> - `Empresa` (company): includes name, CNPJ (Brazilian company ID) and number of employees
 
 ---
 
@@ -49,4 +49,4 @@ The following **diagram** illustrates an example of how the entities might be st
 - H2 / MySQL
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

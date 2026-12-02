@@ -1,21 +1,21 @@
 # Constraint Layouts
 
-Exercício de layouts Android com `ConstraintLayout`: tela de blog post, concurso e série, navegando a partir de um menu.
+Android layout exercise with `ConstraintLayout`: blog post, contest and TV series screens, navigated from a menu.
 
-## Conceitos praticados
+## Concepts practiced
 
-- `ConstraintLayout` e restrições entre views
-- Navegação entre Activities com `Intent`
+- `ConstraintLayout` and constraints between views
+- Navigation between Activities with `Intent`
 
-## Tecnologias
+## Technologies
 
 Java · Android SDK
 
-## Como executar
+## How to run
 
-Abra a pasta no **Android Studio**, aguarde a sincronização do Gradle e execute em um emulador ou dispositivo (`Run ▶`).
+Open the folder in **Android Studio**, wait for the Gradle sync and run it on an emulator or device (`Run ▶`).
 
-> Repositório original: [`Constraint_Layouts`](https://github.com/Mateus-Oliveira-Monteiro/Constraint_Layouts) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Constraint_Layouts`](https://github.com/Mateus-Oliveira-Monteiro/Constraint_Layouts) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,26 +1,26 @@
-# Lista 02 — Matrizes em C
+# List 02 — Matrices in C
 
-Onze exercícios sobre alocação, leitura e operações com matrizes bidimensionais.
+Eleven exercises on allocating, reading and operating on two-dimensional matrices.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Matrizes com dimensões informadas pelo usuário
-- Percorrer linhas e colunas com laços aninhados
-- Soma e subtração de matrizes de mesma ordem
-- Multiplicação por escalar e busca de valores
-- Formatação de saída tabular
+- Matrices with user-defined dimensions
+- Traversing rows and columns with nested loops
+- Addition and subtraction of same-order matrices
+- Scalar multiplication and value search
+- Tabular output formatting
 
-## Tecnologias
+## Technologies
 
 C
 
-## Como executar
+## How to run
 
 ```bash
 gcc "Exercise 01.c" -o ex01 && ./ex01
 ```
 
-Cada arquivo `.c` é um programa independente.
+Each `.c` file is a standalone program.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,19 +1,19 @@
-# Lista 03 — Herança e polimorfismo
+# List 03 — Inheritance and polymorphism
 
-Evolução do sistema bancário da lista anterior com hierarquias de classes, construtores e membros estáticos.
+Evolution of the previous list's banking system with class hierarchies, constructors and static members.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Herança (`extends`) e sobrescrita de métodos
-- Polimorfismo (`atualiza(taxa)` diferente por tipo de conta)
-- Construtores e atributos `static` (contador de contas e portas)
-- Autenticação simples (`Gerente.autentica`)
+- Inheritance (`extends`) and method overriding
+- Polymorphism (`atualiza(taxa)` behaves differently per account type)
+- Constructors and `static` attributes (account and door counters)
+- Simple authentication (`Gerente.autentica`)
 
-## Tecnologias
+## Technologies
 
 Java · NetBeans
 
-## Diagrama de classes (pacote `banco`)
+## Class diagram (`banco` package)
 
 ```mermaid
 classDiagram
@@ -44,16 +44,16 @@ classDiagram
     }
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
-java -cp out <ClassePrincipal>
+java -cp out <MainClass>
 ```
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

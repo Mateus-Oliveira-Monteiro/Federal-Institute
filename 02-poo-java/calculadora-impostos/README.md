@@ -1,28 +1,28 @@
-# Calculadora de impostos
+# Tax calculator
 
-Calcula o preço final de um produto somando frete, seguro, margem de lucro e o imposto escolhido.
+Computes a product's final price by adding shipping, insurance, profit margin and the selected tax.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Classes e construtores sobrecarregados
-- Regras de negócio em métodos
+- Classes and overloaded constructors
+- Business rules in methods
 
-## Tecnologias
+## Technologies
 
 Java
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out Program
 ```
 
-> Repositório original: [`Calculadora-Impostos`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora-Impostos) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Calculadora-Impostos`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora-Impostos) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

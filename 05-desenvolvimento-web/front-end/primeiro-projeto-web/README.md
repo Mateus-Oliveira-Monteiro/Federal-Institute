@@ -1,22 +1,22 @@
-# Primeiro projeto web — Culinária espanhola
+# First web project — Spanish cuisine
 
-Site multipágina sobre culinária espanhola (paella, cocido madrileño, tapas), com páginas de serviços e contato. Foi o primeiro site, de 2022.
+Multi-page website about Spanish cuisine (paella, cocido madrileño, tapas), with services and contact pages. My first website, from 2022.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Estrutura semântica de HTML
-- Navegação entre páginas
-- Estilização com CSS externo
+- Semantic HTML structure
+- Navigation between pages
+- Styling with external CSS
 
-## Tecnologias
+## Technologies
 
 HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`Primeiro-projeto-web`](https://github.com/Mateus-Oliveira-Monteiro/Primeiro-projeto-web) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Primeiro-projeto-web`](https://github.com/Mateus-Oliveira-Monteiro/Primeiro-projeto-web) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

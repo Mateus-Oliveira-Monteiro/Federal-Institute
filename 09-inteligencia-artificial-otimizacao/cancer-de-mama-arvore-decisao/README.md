@@ -1,139 +1,139 @@
-# Análise de Câncer de Mama com Decision Tree
+# Breast Cancer Analysis with a Decision Tree
 
-Este projeto implementa uma análise completa do dataset Breast Cancer Wisconsin usando Decision Tree Classifier para diagnóstico de câncer de mama.
+This project performs a complete analysis of the Breast Cancer Wisconsin dataset using a Decision Tree Classifier for breast cancer diagnosis.
 
-## 📋 Descrição do Projeto
+## 📋 Project description
 
-O projeto aborda todos os aspectos solicitados:
+The project covers every requested item:
 
-1. **Carregamento do Dataset**: Utilização do dataset Breast Cancer do scikit-learn
-2. **Identificação da Classe Alvo**: Mapeamento da variável `diagnosis`
-3. **Preprocessamento**: Separação de features e target
-4. **Divisão do Dataset**: 80% treino, 20% teste (random_state=42)
-5. **Treinamento do Modelo**: DecisionTreeClassifier com diferentes random_states
-6. **Predição Interativa**: Interface para inserir novos dados
-7. **Visualização da Árvore**: Plots com matplotlib
-8. **Análise de Max_Depth**: Comparação de diferentes profundidades
-9. **Matriz de Confusão**: Análise detalhada dos erros
+1. **Loading the dataset**: the scikit-learn Breast Cancer dataset
+2. **Identifying the target class**: mapping the `diagnosis` variable
+3. **Preprocessing**: separating features and target
+4. **Splitting the dataset**: 80% training, 20% test (random_state=42)
+5. **Training the model**: DecisionTreeClassifier with different random_states
+6. **Interactive prediction**: an interface to enter new data
+7. **Tree visualization**: plots with matplotlib
+8. **Max_depth analysis**: comparing different depths
+9. **Confusion matrix**: detailed error analysis
 
-## 🗂️ Arquivos do Projeto
+## 🗂️ Project files
 
-- `breast_cancer_analysis.py`: Análise completa e automatizada
-- `interactive_prediction.py`: Interface interativa para predições
-- `demo_prediction.py`: Demonstração com exemplos específicos
-- `decision_tree_full.png`: Visualização da árvore de decisão
-- `decision_trees_comparison.png`: Comparação de árvores com diferentes max_depth
-- `confusion_matrix.png`: Matriz de confusão visualizada
+- `breast_cancer_analysis.py`: complete, automated analysis
+- `interactive_prediction.py`: interactive prediction interface
+- `demo_prediction.py`: demo with specific examples
+- `decision_tree_full.png`: decision tree visualization
+- `decision_trees_comparison.png`: comparison of trees with different max_depth
+- `confusion_matrix.png`: confusion matrix plot
 
-## 🚀 Como Executar
+## 🚀 How to run
 
-### Análise Completa
+### Complete analysis
 
 ```bash
 python breast_cancer_analysis.py
 ```
 
-### Predição Interativa
+### Interactive prediction
 
 ```bash
 python interactive_prediction.py
 ```
 
-### Demonstração com Exemplos
+### Demo with examples
 
 ```bash
 python demo_prediction.py
 ```
 
-## 📊 Resultados Principais
+## 📊 Main results
 
-### Desempenho do Modelo
+### Model performance
 
-- **Acurácia**: 91.23%
-- **Precisão (Benigno)**: 95.6%
-- **Sensibilidade (Benigno)**: 90.3%
-- **Especificidade (Maligno)**: 92.9%
+- **Accuracy**: 91.23%
+- **Precision (benign)**: 95.6%
+- **Sensitivity (benign)**: 90.3%
+- **Specificity (malignant)**: 92.9%
 
-### Matriz de Confusão
+### Confusion matrix
 
 ```
-                Predito
-Real        Maligno  Benigno
-Maligno        39       3     (TN=39, FP=3)
-Benigno         7      65     (FN=7, TP=65)
+                Predicted
+Actual      Malignant  Benign
+Malignant       39        3     (TN=39, FP=3)
+Benign           7       65     (FN=7, TP=65)
 ```
 
-### Análise do Max_Depth
+### Max_depth analysis
 
-- **max_depth=3**: 93.86% (melhor performance)
+- **max_depth=3**: 93.86% (best performance)
 - **max_depth=5**: 92.11%
 - **max_depth=10**: 91.23%
-- **sem limite**: 91.23%
+- **no limit**: 91.23%
 
-## 📈 Características do Dataset
+## 📈 Dataset characteristics
 
-- **Total de registros**: 569
-- **Features**: 30 características numéricas
-- **Classes**: 0 (Maligno) = 212 casos, 1 (Benigno) = 357 casos
-- **Divisão**: 455 treino (80%) + 114 teste (20%)
+- **Total records**: 569
+- **Features**: 30 numeric features
+- **Classes**: 0 (malignant) = 212 cases, 1 (benign) = 357 cases
+- **Split**: 455 training (80%) + 114 test (20%)
 
-### Features Principais
+### Main features
 
-1. **mean radius**: Raio médio
-2. **mean texture**: Textura média
-3. **mean perimeter**: Perímetro médio
-4. **mean area**: Área média
-5. **mean smoothness**: Suavidade média
-6. **mean compactness**: Compacidade média
-7. **mean concavity**: Concavidade média
-8. **mean concave points**: Pontos côncavos médios
-9. **mean symmetry**: Simetria média
+1. **mean radius**
+2. **mean texture**
+3. **mean perimeter**
+4. **mean area**
+5. **mean smoothness**
+6. **mean compactness**
+7. **mean concavity**
+8. **mean concave points**
+9. **mean symmetry**
 
-## 🔍 Interpretação dos Resultados
+## 🔍 Interpreting the results
 
-### Pontos Fortes do Modelo
+### Model strengths
 
-- Alta precisão para identificar casos benignos (95.6%)
-- Boa especificidade para detectar casos malignos (92.9%)
-- Performance consistente com diferentes random_states
+- High precision when identifying benign cases (95.6%)
+- Good specificity when detecting malignant cases (92.9%)
+- Consistent performance across different random_states
 
-### Pontos de Atenção
+### Points of attention
 
-- **3 Falsos Positivos**: Casos malignos classificados como benignos (CRÍTICO em contexto médico)
-- **7 Falsos Negativos**: Casos benignos classificados como malignos
+- **3 false positives**: malignant cases classified as benign (CRITICAL in a medical context)
+- **7 false negatives**: benign cases classified as malignant
 
-### Impacto do Max_Depth
+### Impact of max_depth
 
-- **Baixo (3)**: Modelo mais simples, melhor generalização
-- **Alto (>10)**: Risco de overfitting, memorização de ruído
-- **Ótimo**: Entre 3-5 para este dataset
+- **Low (3)**: simpler model, better generalization
+- **High (>10)**: risk of overfitting, memorizing noise
+- **Best**: between 3 and 5 for this dataset
 
-## ⚕️ Considerações Médicas
+## ⚕️ Medical disclaimer
 
-**IMPORTANTE**: Esta ferramenta é apenas para fins educacionais e demonstrativos.
+**IMPORTANT**: this tool is for educational and demonstration purposes only.
 
-- ❌ **NÃO substitui** consulta médica profissional
-- ❌ **NÃO deve ser usada** para diagnóstico real
-- ✅ **Útil para** aprendizado de machine learning
-- ✅ **Demonstra** aplicações de IA na saúde
+- ❌ It does **NOT replace** professional medical advice
+- ❌ It must **NOT be used** for real diagnosis
+- ✅ **Useful for** learning machine learning
+- ✅ **Demonstrates** AI applications in healthcare
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies
 
 - **Python 3.12**
-- **pandas**: Manipulação de dados
-- **numpy**: Operações numéricas
-- **scikit-learn**: Machine learning
-- **matplotlib**: Visualização
-- **seaborn**: Visualização estatística
+- **pandas**: data manipulation
+- **numpy**: numeric operations
+- **scikit-learn**: machine learning
+- **matplotlib**: visualization
+- **seaborn**: statistical visualization
 
-## 📝 Como Usar a Predição Interativa
+## 📝 Using the interactive prediction
 
-1. Execute `python interactive_prediction.py`
-2. Insira valores para as características principais
-3. Pressione Enter para usar valores padrão
-4. Veja o resultado da predição com confiança
+1. Run `python interactive_prediction.py`
+2. Enter values for the main features
+3. Press Enter to use the default values
+4. See the prediction and its confidence
 
-### Exemplo de Entrada
+### Sample input
 
 ```
 mean radius (padrão: 14.13): 15.5
@@ -142,7 +142,9 @@ mean perimeter (padrão: 91.97): 98.0
 ...
 ```
 
-### Exemplo de Saída
+*("padrão" = default.)*
+
+### Sample output
 
 ```
 🔍 Diagnóstico Predito: Benigno
@@ -152,27 +154,29 @@ mean perimeter (padrão: 91.97): 98.0
    • Benigno: 85.2%
 ```
 
-## 📊 Gráficos Gerados
+*(Predicted diagnosis: benign · confidence 85.2% · probabilities: malignant 14.8%, benign 85.2%.)*
 
-1. **decision_tree_full.png**: Árvore completa (limitada a 3 níveis para visualização)
-2. **decision_trees_comparison.png**: Comparação de 4 árvores com diferentes max_depth
-3. **confusion_matrix.png**: Heatmap da matriz de confusão
+## 📊 Generated charts
 
-## 🎯 Conclusões
+1. **decision_tree_full.png**: full tree (limited to 3 levels for readability)
+2. **decision_trees_comparison.png**: comparison of 4 trees with different max_depth
+3. **confusion_matrix.png**: confusion matrix heatmap
 
-- O modelo Decision Tree mostrou boa performance (91.23% acurácia)
-- Max_depth=3 ofereceu o melhor equilíbrio simplicidade/performance
-- O modelo tem alta precisão para casos benignos
-- Importante minimizar falsos positivos em contexto médico
-- Ferramenta educacional valiosa para entender classificação médica
+## 🎯 Conclusions
 
----
-
-**Autor**: Análise desenvolvida para atividade acadêmica
-
-**Data**: Setembro 2025
-
-**Objetivo**: Demonstrar aplicação de Machine Learning em diagnóstico médico
+- The decision tree performed well (91.23% accuracy)
+- max_depth=3 offered the best balance between simplicity and performance
+- The model has high precision for benign cases
+- Minimizing false positives is essential in a medical context
+- A valuable educational tool for understanding medical classification
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+
+**Author**: analysis developed for an academic assignment
+
+**Date**: September 2025
+
+**Goal**: demonstrate machine learning applied to medical diagnosis
+
+---
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

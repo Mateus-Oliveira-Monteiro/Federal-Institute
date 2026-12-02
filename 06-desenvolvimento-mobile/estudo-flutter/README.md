@@ -1,25 +1,25 @@
-# Estudo de Flutter
+# Flutter study
 
-Primeiro contato com Flutter: app de uma tela construído com widgets Material.
+First contact with Flutter: a single-screen app built with Material widgets.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Widgets *stateless* e *stateful*
+- *Stateless* and *stateful* widgets
 - Material Design
-- Estrutura de um projeto Flutter multiplataforma
+- Structure of a cross-platform Flutter project
 
-## Tecnologias
+## Technologies
 
 Dart · Flutter
 
-## Como executar
+## How to run
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-> Repositório original: [`Estudo-Flutter`](https://github.com/Mateus-Oliveira-Monteiro/Estudo-Flutter) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Estudo-Flutter`](https://github.com/Mateus-Oliveira-Monteiro/Estudo-Flutter) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,29 +1,29 @@
-# Nota de venda v1 — Factory e interfaces
+# Bill of sale v1 — Factory and interfaces
 
-Primeira versão do sistema de nota de venda: produtos e itens criados por uma `SaleFactory` e manipulados por interfaces.
+First version of the bill of sale system: products and items created by a `SaleFactory` and handled through interfaces.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Programação para interfaces (`InterProduct`, `InterSaleItem`)
-- Fábrica simples (`SaleFactory`)
-- Cálculo de subtotal e total
+- Programming to interfaces (`InterProduct`, `InterSaleItem`)
+- Simple factory (`SaleFactory`)
+- Subtotal and total calculation
 
-## Tecnologias
+## Technologies
 
 Java
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out view.Main
 ```
 
-> Repositório original: [`nota-de-venda`](https://github.com/Mateus-Oliveira-Monteiro/nota-de-venda) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`nota-de-venda`](https://github.com/Mateus-Oliveira-Monteiro/nota-de-venda) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

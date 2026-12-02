@@ -1,21 +1,21 @@
-# Space Station — Estação espacial orientada a objetos
+# Space Station — Object-oriented space station
 
-Simulação de uma estação espacial criada para praticar os pilares da POO. Cada astronauta criado acrescenta 50 kg/dia ao consumo de oxigênio da estação.
+Space station simulation built to practice the OOP pillars. Every astronaut created adds 50 kg/day to the station's oxygen consumption.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Herança e classe abstrata (`Pessoa`)
-- Polimorfismo
+- Inheritance and abstract class (`Pessoa`)
+- Polymorphism
 - Interface (`Relatorio`)
-- Construtores
-- Exceção personalizada (`RelatorioException`)
-- Membros estáticos (consumo de oxigênio compartilhado)
+- Constructors
+- Custom exception (`RelatorioException`)
+- Static members (shared oxygen consumption)
 
-## Tecnologias
+## Technologies
 
 Java · UML
 
-## Modelo de classes
+## Class model
 
 ```mermaid
 classDiagram
@@ -24,7 +24,7 @@ classDiagram
     Relatorio <|.. Astronauta
     Missao --> Foguete
     Missao --> Investimento
-    Astronauta ..> Oxigenio : aumenta consumo
+    Astronauta ..> Oxigenio : increases consumption
     class Pessoa{
         <<abstract>>
         +nome
@@ -41,24 +41,24 @@ classDiagram
     }
 ```
 
-O diagrama UML original feito para a disciplina está em [`UML model.png`](UML%20model.png).
+The original UML diagram made for the course is in [`UML model.png`](UML%20model.png).
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out estacao_espacial.TesteEstacao
 ```
 
-## Equipe
+## Team
 
 [Mateus Monteiro](https://github.com/Mateus-Oliveira-Monteiro) · [Endrio Emanuel](https://github.com/Dryzin)
 
-> Repositório original: [`Space-Station`](https://github.com/Mateus-Oliveira-Monteiro/Space-Station) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Space-Station`](https://github.com/Mateus-Oliveira-Monteiro/Space-Station) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

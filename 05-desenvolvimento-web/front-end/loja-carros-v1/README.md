@@ -1,20 +1,20 @@
-# Loja de carros — v1
+# Car dealership — v1
 
-Primeira versão da página de uma loja de automóveis (estrutura).
+First version of a car dealership page (structure).
 
-## Conceitos praticados
+## Concepts practiced
 
-- Estrutura HTML da página
+- HTML page structure
 
-## Tecnologias
+## Technologies
 
 HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`loja-carros`](https://github.com/Mateus-Oliveira-Monteiro/loja-carros) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`loja-carros`](https://github.com/Mateus-Oliveira-Monteiro/loja-carros) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

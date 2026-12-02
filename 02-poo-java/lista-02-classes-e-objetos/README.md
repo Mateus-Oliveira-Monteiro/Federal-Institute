@@ -1,37 +1,37 @@
-# Lista 02 — Classes e objetos
+# List 02 — Classes and objects
 
-Exercícios de modelagem de classes: banco, casa com portas, contas a pagar e tipos primitivos.
+Class modeling exercises: bank, house with doors, bills to pay and primitive types.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Classes, atributos e métodos
-- Encapsulamento com getters/setters
-- Referências entre objetos (transferência entre contas)
-- Tipos primitivos e operadores
+- Classes, attributes and methods
+- Encapsulation with getters/setters
+- References between objects (transfer between accounts)
+- Primitive types and operators
 
-## Tecnologias
+## Technologies
 
 Java · NetBeans
 
-## Pacotes
+## Packages
 
-| Pacote | Conteúdo |
+| Package | Contents |
 |---|---|
-| `banco` | `Conta`, `Cliente`, `Funcionario` — saque, depósito, transferência e bonificação |
-| `casa` | `Casa`, `Porta`, `Pessoa` — estado de objetos e composição |
-| `contasPagas` | `Conta`, `Cliente`, `Produto` — controle de vencimentos |
-| `sintaxe` | Tipos primitivos e operações aritméticas |
+| `banco` | `Conta`, `Cliente`, `Funcionario` — withdraw, deposit, transfer and bonus |
+| `casa` | `Casa`, `Porta`, `Pessoa` — object state and composition |
+| `contasPagas` | `Conta`, `Cliente`, `Produto` — due date tracking |
+| `sintaxe` | Primitive types and arithmetic operations |
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
-java -cp out <ClassePrincipal>
+java -cp out <MainClass>
 ```
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

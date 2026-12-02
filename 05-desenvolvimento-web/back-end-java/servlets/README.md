@@ -1,24 +1,24 @@
-# Fundamentos de Servlets
+# Servlet fundamentals
 
-Servlets didáticos que exploram cada parte de uma requisição/resposta HTTP.
+Teaching servlets that explore each part of an HTTP request/response.
 
-## Conceitos praticados
+## Concepts practiced
 
-- `HeadersServlet` — leitura de cabeçalhos
-- `MethodsServlet` — métodos HTTP (`OPTIONS`)
-- `RequestBodyServlet` — corpo de requisições GET/POST
-- `SessionServlet` — sessão do usuário
-- `StatusServlet` — códigos de status
+- `HeadersServlet` — reading headers
+- `MethodsServlet` — HTTP methods (`OPTIONS`)
+- `RequestBodyServlet` — GET/POST request bodies
+- `SessionServlet` — user session
+- `StatusServlet` — status codes
 
-## Tecnologias
+## Technologies
 
 Java · Jakarta Servlet · Tomcat
 
-## Como executar
+## How to run
 
-Rode em um **Apache Tomcat 10+** e acesse cada servlet pela URL mapeada em `@WebServlet`.
+Run it on **Apache Tomcat 10+** and open each servlet at the URL mapped in `@WebServlet`.
 
-> Repositório original: [`Servlets`](https://github.com/Mateus-Oliveira-Monteiro/Servlets) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Servlets`](https://github.com/Mateus-Oliveira-Monteiro/Servlets) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

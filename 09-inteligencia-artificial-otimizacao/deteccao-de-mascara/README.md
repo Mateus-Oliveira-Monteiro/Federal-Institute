@@ -1,35 +1,35 @@
-# Detecção de máscara no navegador
+# Face mask detection in the browser
 
-Classificador de imagem treinado no **Teachable Machine** que, pela webcam e em tempo real, identifica se a pessoa está usando máscara.
+Image classifier trained with **Teachable Machine** that uses the webcam to detect, in real time, whether a person is wearing a mask.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Transfer learning com Teachable Machine
-- Inferência no navegador com TensorFlow.js
-- Acesso à webcam
+- Transfer learning with Teachable Machine
+- In-browser inference with TensorFlow.js
+- Webcam access
 
-## Tecnologias
+## Technologies
 
 JavaScript · TensorFlow.js · Teachable Machine
 
 ```mermaid
 flowchart LR
-    W[Webcam] --> F[Frame] --> M[Modelo TF.js<br/>my_model/] --> P{Probabilidades}
-    P --> A[Com máscara]
-    P --> B[Sem máscara]
+    W[Webcam] --> F[Frame] --> M[TF.js model<br/>my_model/] --> P{Probabilities}
+    P --> A[With mask]
+    P --> B[Without mask]
 ```
 
-## Como executar
+## How to run
 
-Sirva a pasta com um servidor local (o modelo é carregado via `fetch`):
+Serve the folder with a local server (the model is loaded via `fetch`):
 
 ```bash
 npx serve .
 ```
 
-Abra o endereço indicado e permita o acesso à câmera.
+Open the address shown and allow camera access.
 
-> Repositório original: [`mask-detection-IA`](https://github.com/Mateus-Oliveira-Monteiro/mask-detection-IA) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`mask-detection-IA`](https://github.com/Mateus-Oliveira-Monteiro/mask-detection-IA) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,30 +1,30 @@
-# To-Do List com lista ligada
+# To-Do List with a linked list
 
-Lista de tarefas web em que a ordem respeita primeiro a **prioridade** e depois a ordem de inserção. A estrutura por trás é uma **lista ligada** implementada do zero em JavaScript.
+Web to-do list ordered first by **priority** and then by insertion order. Underneath it is a **linked list** implemented from scratch in JavaScript.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Lista ligada (`No`, `LinkedList`) com inserção ordenada
-- Remoção do início e consulta sem remover
-- Cálculo de tempo gasto em cada tarefa (dias, horas e minutos)
-- Manipulação do DOM
+- Linked list (`No`, `LinkedList`) with ordered insertion
+- Removing from the head and peeking without removing
+- Time spent on each task (days, hours and minutes)
+- DOM manipulation
 
-## Tecnologias
+## Technologies
 
 JavaScript · HTML · CSS
 
 ```mermaid
 flowchart LR
-    H((head)) --> A["Prioridade 1<br/>Estudar"] --> B["Prioridade 1<br/>Lavar louça"] --> C["Prioridade 3<br/>Ler"] --> N((null))
+    H((head)) --> A["Priority 1<br/>Study"] --> B["Priority 1<br/>Wash dishes"] --> C["Priority 3<br/>Read"] --> N((null))
 ```
 
-![Tela do projeto](https://github.com/user-attachments/assets/8d6a9f44-e592-4e9d-b74b-aaefe2b23357)
+![Project screen](https://github.com/user-attachments/assets/8d6a9f44-e592-4e9d-b74b-aaefe2b23357)
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`ToDo-List`](https://github.com/Mateus-Oliveira-Monteiro/ToDo-List) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`ToDo-List`](https://github.com/Mateus-Oliveira-Monteiro/ToDo-List) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,34 +1,34 @@
-# 03 · Algoritmos e estruturas de dados
+# 03 · Algorithms and data structures
 
-Implementações próprias de estruturas clássicas (lista ligada, fila circular, pilha) e algoritmos de ordenação e busca, algumas com interface web.
+Hand-made implementations of classic structures (linked list, circular queue, stack) and sorting and search algorithms, some with a web interface.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [Ordenação genérica](java-sorts) | Bubble, Selection e Insertion com contagem de comparações | Java |
-| [Merge Sort](merge-sort) | Divisão e conquista recursiva | Java |
-| [Backtracking Maze](backtracking-maze) | Rato encontra o queijo por backtracking | C# |
-| [To-Do List](todo-list-lista-ligada) | Lista ligada com prioridade | JavaScript |
-| [Fila de atendimento](fila-de-atendimento) | Fila circular com busca por CPF | JavaScript |
+| [Generic sorting](java-sorts) | Bubble, Selection and Insertion with comparison counting | Java |
+| [Merge Sort](merge-sort) | Recursive divide and conquer | Java |
+| [Backtracking Maze](backtracking-maze) | A rat finds the cheese through backtracking | C# |
+| [To-Do List](todo-list-lista-ligada) | Linked list with priority | JavaScript |
+| [Service queue](fila-de-atendimento) | Circular queue with search by CPF | JavaScript |
 
-## Complexidade dos algoritmos implementados
+## Complexity of the implemented algorithms
 
-| Algoritmo / estrutura | Operação principal | Custo |
+| Algorithm / structure | Main operation | Cost |
 |---|---|---|
-| Bubble / Selection / Insertion | ordenar | O(n²) |
-| Merge Sort | ordenar | O(n log n) |
-| Lista ligada ordenada | inserir com prioridade | O(n) |
-| Fila circular | enfileirar / desenfileirar | O(1) |
-| Backtracking no labirinto | encontrar caminho | O(4ⁿ) no pior caso |
+| Bubble / Selection / Insertion | sort | O(n²) |
+| Merge Sort | sort | O(n log n) |
+| Ordered linked list | insert with priority | O(n) |
+| Circular queue | enqueue / dequeue | O(1) |
+| Maze backtracking | find a path | O(4ⁿ) worst case |
 
 ```mermaid
 xychart-beta
-    title "Comparações no pior caso (n elementos)"
+    title "Worst-case comparisons (n elements)"
     x-axis [10, 20, 40, 80, 160]
-    y-axis "comparações"
+    y-axis "comparisons"
     line [45, 190, 780, 3160, 12720]
     line [33, 86, 213, 506, 1172]
 ```
-*Linha de cima: algoritmos O(n²) (n·(n−1)/2). Linha de baixo: Merge Sort (n·log₂n).*
+*Top line: O(n²) algorithms (n·(n−1)/2). Bottom line: Merge Sort (n·log₂n).*
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)

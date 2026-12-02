@@ -1,25 +1,25 @@
-# Matrizes e arquivos — Análise de temperaturas
+# Matrices and files — Temperature analysis
 
-Programa em C que lê temperaturas de um arquivo texto para uma matriz e oferece um menu de análises.
+C program that reads temperatures from a text file into a matrix and offers an analysis menu.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Leitura de arquivos com `fopen`/`fscanf`
-- Matrizes como estrutura de dados
-- Médias, maior amplitude térmica e contagem abaixo de um limiar
-- Menu de opções em laço
+- Reading files with `fopen`/`fscanf`
+- Matrices as a data structure
+- Averages, largest temperature range and count below a threshold
+- Looping options menu
 
-## Tecnologias
+## Technologies
 
 C
 
-## Como executar
+## How to run
 
 ```bash
-gcc "Exercise 01.c" -o temperaturas && ./temperaturas
+gcc "Exercise 01.c" -o temperatures && ./temperatures
 ```
 
-O arquivo `temperaturas.txt` precisa estar na mesma pasta.
+The `temperaturas.txt` file must be in the same folder.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,38 +1,38 @@
-# 08 · Sistemas distribuídos
+# 08 · Distributed systems
 
-Comunicação entre processos: threads e semáforos, sockets UDP/TCP, IP Multicast, invocação remota (RMI) e formatos de serialização.
+Inter-process communication: threads and semaphores, UDP/TCP sockets, IP Multicast, remote invocation (RMI) and serialization formats.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [Semáforo](semaforo-produtor-consumidor) | Produtor-consumidor com `Semaphore` | Java |
-| [Chat UDP](chat-udp) | Chat ponto a ponto sem conexão | Java · Swing |
-| [Chat UDP/TCP](chat-udp-tcp) | Escolha de protocolo em tempo de execução | Java · Swing |
-| [Chat Multicast](chat-multicast) | Chat em grupo via IP Multicast | Java · Swing |
-| [Calculadora RMI](calculadora-rmi) | Operações executadas em servidor remoto | Java RMI · Swing |
-| [Serialização](serializacao) | Protobuf, Avro e MessagePack | Java · Maven |
+| [Semaphore](semaforo-produtor-consumidor) | Producer-consumer with `Semaphore` | Java |
+| [UDP chat](chat-udp) | Connectionless point-to-point chat | Java · Swing |
+| [UDP/TCP chat](chat-udp-tcp) | Protocol chosen at runtime | Java · Swing |
+| [Multicast chat](chat-multicast) | Group chat over IP Multicast | Java · Swing |
+| [RMI calculator](calculadora-rmi) | Operations executed on a remote server | Java RMI · Swing |
+| [Serialization](serializacao) | Protobuf, Avro and MessagePack | Java · Maven |
 
-## Evolução do chat
+## Chat evolution
 
 ```mermaid
 flowchart LR
-    U[Chat UDP<br/>DatagramSocket] --> T[Chat UDP/TCP<br/>+ Socket/ServerSocket] --> M[Chat Multicast<br/>+ MulticastSocket · grupos]
+    U[UDP chat<br/>DatagramSocket] --> T[UDP/TCP chat<br/>+ Socket/ServerSocket] --> M[Multicast chat<br/>+ MulticastSocket · groups]
 ```
 
-## Modelos de comunicação estudados
+## Communication models studied
 
 ```mermaid
 sequenceDiagram
     participant A as Peer A
     participant B as Peer B
-    participant G as Grupo multicast
-    Note over A,B: UDP — sem conexão
-    A-)B: datagrama
-    Note over A,B: TCP — orientado a conexão
-    A->>B: SYN / conexão
-    A->>B: mensagem (entrega garantida e ordenada)
-    Note over A,G: Multicast — um para muitos
-    A-)G: datagrama para 230.0.0.x
-    G-)B: entregue a todos os membros
+    participant G as Multicast group
+    Note over A,B: UDP — connectionless
+    A-)B: datagram
+    Note over A,B: TCP — connection-oriented
+    A->>B: SYN / connection
+    A->>B: message (guaranteed, ordered delivery)
+    Note over A,G: Multicast — one to many
+    A-)G: datagram to 230.0.0.x
+    G-)B: delivered to all members
 ```
 
 ## RMI
@@ -41,8 +41,8 @@ sequenceDiagram
 flowchart LR
     C[CalculatorClientGUI] -- "lookup('Calculator')" --> R[(RMI Registry)]
     C -- "stub.add(a, b)" --> S[CalculatorImpl<br/>UnicastRemoteObject]
-    S -- resultado --> C
+    S -- result --> C
 ```
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)

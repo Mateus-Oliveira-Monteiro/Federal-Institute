@@ -1,29 +1,29 @@
-# Nota de venda v3 — GRASP Information Expert
+# Bill of sale v3 — GRASP Information Expert
 
-A venda passa a criar os próprios itens (`Creator`) e cada classe calcula o que conhece (`Information Expert`). Adiciona formas de pagamento polimórficas (Crédito, Débito, Pix).
+The sale now creates its own items (`Creator`) and each class computes what it knows (`Information Expert`). Adds polymorphic payment methods (Credit, Debit, Pix).
 
-## Conceitos praticados
+## Concepts practiced
 
-- GRASP **Information Expert** e **Creator**
-- Polimorfismo em `Payment`
-- "Banco de dados" em memória com `Map`
+- GRASP **Information Expert** and **Creator**
+- Polymorphism in `Payment`
+- In-memory "database" with a `Map`
 
-## Tecnologias
+## Technologies
 
 Java
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out view.Main
 ```
 
-> Repositório original: [`nota-de-venda-v3`](https://github.com/Mateus-Oliveira-Monteiro/nota-de-venda-v3) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`nota-de-venda-v3`](https://github.com/Mateus-Oliveira-Monteiro/nota-de-venda-v3) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

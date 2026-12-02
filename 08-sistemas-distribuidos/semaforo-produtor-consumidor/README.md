@@ -1,15 +1,15 @@
-# Produtor-consumidor com semáforos
+# Producer-consumer with semaphores
 
-Duas *threads* compartilham um buffer de uma posição (`Cube`). Dois semáforos garantem que o consumidor só lê depois que o produtor escreve, e vice-versa.
+Two *threads* share a one-slot buffer (`Cube`). Two semaphores ensure the consumer only reads after the producer writes, and vice versa.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Threads em Java
+- Threads in Java
 - `java.util.concurrent.Semaphore`
-- Exclusão mútua e sincronização
-- Problema clássico produtor-consumidor
+- Mutual exclusion and synchronization
+- Classic producer-consumer problem
 
-## Tecnologias
+## Technologies
 
 Java
 
@@ -20,25 +20,25 @@ sequenceDiagram
     participant K as Consumer
     Note over C: producerSem = 1 · consumerSem = 0
     P->>C: producerSem.acquire()
-    P->>C: put(valor)
+    P->>C: put(value)
     P->>C: consumerSem.release()
     K->>C: consumerSem.acquire()
     K->>C: get()
     K->>C: producerSem.release()
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
-> Repositório original: [`Java-semaphore`](https://github.com/Mateus-Oliveira-Monteiro/Java-semaphore) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Java-semaphore`](https://github.com/Mateus-Oliveira-Monteiro/Java-semaphore) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

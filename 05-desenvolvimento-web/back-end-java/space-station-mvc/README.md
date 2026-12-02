@@ -1,38 +1,38 @@
 # Space Station MVC
 
-Versão web do projeto Space Station: cadastro de astronautas, foguetes, missões, combustível, oxigênio, especialidades, empresas parceiras e relatórios.
+Web version of the Space Station project: management of astronauts, rockets, missions, fuel, oxygen, specialties, partner companies and reports.
 
-## Conceitos praticados
+## Concepts practiced
 
-- MVC com Servlets
-- DAOs por entidade
-- Modelagem relacional (10 tabelas no MySQL Workbench)
-- Login de usuário
+- MVC with Servlets
+- One DAO per entity
+- Relational modeling (10 tables in MySQL Workbench)
+- User login
 
-## Tecnologias
+## Technologies
 
 Java · Servlet/JSP · Maven · MySQL
 
-## Arquitetura
+## Architecture
 
 ```mermaid
 flowchart LR
-    B[Navegador] -- HTTP --> C[Controllers<br/>HttpServlet]
+    B[Browser] -- HTTP --> C[Controllers<br/>HttpServlet]
     C --> F{{LoginFilter}}
     C --> D[DAOs<br/>DAOFactory]
     D --> DB[(MySQL)]
-    C -- forward --> V[Views JSP + JSTL]
+    C -- forward --> V[JSP + JSTL views]
     V --> B
 ```
 
-## Como executar
+## How to run
 
-1. Importe o projeto no **Eclipse** (Dynamic Web Project) ou no IntelliJ.
-2. Crie o banco MySQL com `Banco Estacao completo.txt`.
-3. Ajuste usuário e senha na fábrica de conexões.
-4. Rode em um **Apache Tomcat 10+** e acesse `http://localhost:8080/<projeto>`.
+1. Import the project into **Eclipse** (Dynamic Web Project) or IntelliJ.
+2. Create the MySQL database with `Banco Estacao completo.txt`.
+3. Set the user and password in the connection factory.
+4. Run it on **Apache Tomcat 10+** and open `http://localhost:8080/<project>`.
 
-> Repositório original: [`Space-Station-MVC`](https://github.com/Mateus-Oliveira-Monteiro/Space-Station-MVC) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Space-Station-MVC`](https://github.com/Mateus-Oliveira-Monteiro/Space-Station-MVC) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

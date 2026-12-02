@@ -1,31 +1,31 @@
-# Lista 03 — Pequenos sistemas de cadastro (C#)
+# List 03 — Small registration systems (C#)
 
-Cinco sistemas de console em C# que modelam registros com `struct`/classes e listas, cada um com menu de opções.
+Five C# console systems that model records with `struct`s/classes and lists, each with an options menu.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Modelagem de registros (`struct`) e listas genéricas (`List<T>`)
-- Menus interativos de console
-- Cadastro, busca, listagem e relatórios
-- Cálculos agregados (totais semanais, custo de energia)
+- Record modeling (`struct`) and generic lists (`List<T>`)
+- Interactive console menus
+- Create, search, list and report
+- Aggregate calculations (weekly totals, energy cost)
 
-## Tecnologias
+## Technologies
 
 C# · .NET
 
-## Sistemas
+## Systems
 
-| Sistema | O que faz |
+| System | What it does |
 |---|---|
-| `CadastroBiblioteca` | Cadastra livros (título, autor, ano, prateleira) e busca por título |
-| `ControleFazenda` | Controla animais: produção de leite, consumo de ração, nascimento e abate |
-| `ControleJogos` | Coleção de jogos com console, ranking e controle de empréstimos |
-| `SistemaCadastro2023` | Cadastro de bandas com gênero, integrantes e ranking |
-| `SistemaControleEnergia` | Eletrodomésticos com potência e tempo de uso; calcula o custo mensal |
+| `CadastroBiblioteca` | Registers books (title, author, year, shelf) and searches by title |
+| `ControleFazenda` | Tracks farm animals: milk production, feed consumption, births and slaughter |
+| `ControleJogos` | Game collection with console, ranking and loan tracking |
+| `SistemaCadastro2023` | Band registry with genre, members and ranking |
+| `SistemaControleEnergia` | Appliances with power and usage time; computes the monthly cost |
 
-## Como executar
+## How to run
 
-Abra o arquivo `.sln` no **Visual Studio** e execute com `F5`, ou pelo terminal com `dotnet run` na pasta do `.csproj` (projetos .NET Framework precisam do Visual Studio no Windows).
+Open the `.sln` file in **Visual Studio** and run with `F5`, or from the terminal with `dotnet run` in the `.csproj` folder (.NET Framework projects require Visual Studio on Windows).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

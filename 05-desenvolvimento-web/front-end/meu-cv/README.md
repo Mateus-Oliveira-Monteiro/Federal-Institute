@@ -1,21 +1,21 @@
-# Meu currículo em HTML
+# My résumé in HTML
 
-Currículo pessoal construído como página web.
+Personal résumé built as a web page.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Estruturação de conteúdo com HTML
-- Layout com CSS
+- Structuring content with HTML
+- Layout with CSS
 
-## Tecnologias
+## Technologies
 
 HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`meu-cv`](https://github.com/Mateus-Oliveira-Monteiro/meu-cv) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`meu-cv`](https://github.com/Mateus-Oliveira-Monteiro/meu-cv) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

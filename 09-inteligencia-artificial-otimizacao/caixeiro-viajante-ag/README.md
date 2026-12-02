@@ -1,62 +1,62 @@
-# Algoritmo Genético para o Problema do Caixeiro Viajante (TSP)
+# Genetic Algorithm for the Traveling Salesman Problem (TSP)
 
-## 📋 Descrição do Projeto
+## 📋 Project description
 
-Este projeto implementa um **Algoritmo Genético (AG)** para resolver o **Problema do Caixeiro Viajante (TSP - Traveling Salesman Problem)**, onde o objetivo é encontrar o caminho de menor custo (menor distância total) que visita todas as cidades exatamente uma vez e retorna à cidade inicial.
+This project implements a **Genetic Algorithm (GA)** to solve the **Traveling Salesman Problem (TSP)**: find the lowest-cost route (shortest total distance) that visits every city exactly once and returns to the starting city.
 
-O algoritmo foi adaptado de uma implementação original para o problema da mochila, modificando a representação dos cromossomos e os operadores genéticos para trabalhar com permutações de cidades.
+The algorithm was adapted from an original implementation for the knapsack problem, changing the chromosome representation and the genetic operators to work with permutations of cities.
 
 ---
 
-## 🏗️ Estrutura do Projeto
+## 🏗️ Project structure
 
-O projeto é composto por três arquivos principais:
+The project has three main files:
 
 ### 1. **Cidade.java**
-Representa uma cidade no problema do TSP.
+Represents a city in the TSP.
 
-**Atributos:**
-- `nome` (String): Nome da cidade
-- `x` (double): Coordenada X da cidade
-- `y` (double): Coordenada Y da cidade
+**Attributes:**
+- `nome` (String): city name
+- `x` (double): X coordinate
+- `y` (double): Y coordinate
 
-**Métodos principais:**
-- `getNome()`: Retorna o nome da cidade
-- `getX()`, `getY()`: Retorna as coordenadas da cidade
-- `distanciaPara(Cidade outra)`: Calcula a distância euclidiana até outra cidade
-- `equals()` e `hashCode()`: Implementados para permitir comparação entre cidades
-- `toString()`: Retorna representação textual da cidade
+**Main methods:**
+- `getNome()`: returns the city name
+- `getX()`, `getY()`: return the coordinates
+- `distanciaPara(Cidade outra)`: Euclidean distance to another city
+- `equals()` and `hashCode()`: allow comparing cities
+- `toString()`: text representation of the city
 
 ### 2. **AGtsp.java**
-Implementa o algoritmo genético para resolver o TSP.
+Implements the genetic algorithm for the TSP.
 
-**Atributos principais:**
-- `cidades`: Lista de todas as cidades a serem visitadas
-- `populacao`: Lista de cromossomos (cada um representa uma rota)
-- `tamPopulacao`: Tamanho da população
-- `probMutacao`: Probabilidade de mutação (%)
-- `qtdeCruzamentos`: Número de cruzamentos por geração
-- `numeroGeracoes`: Número de gerações a executar
+**Main attributes:**
+- `cidades`: list of all cities to visit
+- `populacao`: list of chromosomes (each one is a route)
+- `tamPopulacao`: population size
+- `probMutacao`: mutation probability (%)
+- `qtdeCruzamentos`: number of crossovers per generation
+- `numeroGeracoes`: number of generations to run
 
-**Métodos principais:**
-- `carregarCidades(String arquivo)`: Lê as cidades do arquivo CSV
-- `criarCromossomo()`: Cria uma permutação aleatória de cidades
-- `criarPopulacao()`: Inicializa a população com cromossomos aleatórios
-- `fitness(ArrayList<Cidade> cromossomo)`: Calcula o fitness (inverso da distância total)
-- `cruzamentoPMX()`: Realiza cruzamento PMX entre dois pais
-- `mutacao()`: Aplica mutação por troca de posições
-- `operadoresGeneticos()`: Aplica seleção, cruzamento e mutação
-- `executar()`: Loop principal do algoritmo genético
+**Main methods:**
+- `carregarCidades(String arquivo)`: reads the cities from the CSV file
+- `criarCromossomo()`: creates a random permutation of cities
+- `criarPopulacao()`: initializes the population with random chromosomes
+- `fitness(ArrayList<Cidade> cromossomo)`: computes fitness (inverse of the total distance)
+- `cruzamentoPMX()`: PMX crossover between two parents
+- `mutacao()`: swap mutation
+- `operadoresGeneticos()`: applies selection, crossover and mutation
+- `executar()`: main loop of the genetic algorithm
 
 ### 3. **cidades.csv**
-Arquivo CSV contendo as cidades brasileiras com suas coordenadas.
+CSV file with Brazilian cities and their coordinates.
 
-**Formato:**
+**Format:**
 ```
-NomeDaCidade,coordenadaX,coordenadaY
+CityName,coordinateX,coordinateY
 ```
 
-**Exemplo:**
+**Example:**
 ```
 São Paulo,74,61
 Rio de Janeiro,86,54
@@ -65,110 +65,110 @@ Belo Horizonte,82,64
 
 ---
 
-## 🧬 Como Funciona o Algoritmo Genético
+## 🧬 How the genetic algorithm works
 
-### 1. **Representação do Cromossomo**
-Cada cromossomo é uma **permutação de cidades**, representando uma rota completa que visita todas as cidades.
+### 1. **Chromosome representation**
+Each chromosome is a **permutation of cities**, representing a complete route that visits every city.
 
-**Exemplo:**
+**Example:**
 ```
 [São Paulo, Rio de Janeiro, Belo Horizonte, Brasília, ...]
 ```
 
-### 2. **Função Fitness**
-O fitness é calculado como o **inverso da distância total** da rota:
+### 2. **Fitness function**
+Fitness is the **inverse of the route's total distance**:
 
 ```
-fitness = 1 / distância_total
+fitness = 1 / total_distance
 ```
 
-- **Menor distância** → **Maior fitness** → **Melhor solução**
-- A distância total inclui o retorno à cidade inicial (ciclo fechado)
+- **Shorter distance** → **higher fitness** → **better solution**
+- The total distance includes the return to the starting city (closed cycle)
 
-### 3. **Seleção por Roleta**
-Os indivíduos são selecionados proporcionalmente ao seu fitness:
-- Indivíduos com melhor fitness têm maior probabilidade de serem selecionados
-- A roleta virtual contém múltiplas cópias de cada indivíduo proporcionalmente ao seu fitness
+### 3. **Roulette-wheel selection**
+Individuals are selected in proportion to their fitness:
+- Individuals with better fitness are more likely to be chosen
+- The virtual roulette holds multiple copies of each individual, proportional to its fitness
 
-### 4. **Cruzamento PMX (Partially Mapped Crossover)**
-Técnica específica para permutações que garante filhos válidos:
+### 4. **PMX crossover (Partially Mapped Crossover)**
+A permutation-specific technique that guarantees valid offspring:
 
-**Exemplo de PMX:**
+**PMX example:**
 ```
-Pais:
-Pai1: [A B C H E F G D]
-Pai2: [H G F E D C B A]
+Parents:
+Parent1: [A B C H E F G D]
+Parent2: [H G F E D C B A]
 
-1. Escolher dois pontos de corte (ex: posições 2 a 5)
-2. Copiar segmento do Pai2 para Filho1:
-   Filho1: [_ _ C H E F _ _]
+1. Pick two cut points (e.g. positions 2 to 5)
+2. Copy the segment from Parent2 into Child1:
+   Child1: [_ _ C H E F _ _]
 
-3. Preencher restante com genes do Pai1, respeitando a permutação
-   (sem duplicatas, usando mapeamento quando necessário)
-   Filho1: [A B C H E F G D]
-```
-
-### 5. **Mutação por Troca (Swap)**
-Troca aleatória de duas cidades na rota:
-
-```
-Antes:  [A B C D E F]
-Depois: [A D C B E F]  (trocou B e D)
+3. Fill the rest with Parent1's genes, keeping it a permutation
+   (no duplicates, using the mapping when needed)
+   Child1: [A B C H E F G D]
 ```
 
-### 6. **Elitismo**
-O melhor indivíduo de cada geração é preservado automaticamente na próxima geração.
+### 5. **Swap mutation**
+Randomly swaps two cities in the route:
 
-### 7. **Evolução**
-O algoritmo executa por um número definido de gerações:
-1. Criar população inicial aleatória
-2. Para cada geração:
-   - Avaliar fitness de todos os indivíduos
-   - Criar roleta de seleção
-   - Gerar nova população via cruzamento e mutação
-   - Aplicar elitismo
-3. Retornar a melhor solução encontrada
+```
+Before: [A B C D E F]
+After:  [A D C B E F]  (swapped B and D)
+```
+
+### 6. **Elitism**
+The best individual of each generation is automatically kept in the next one.
+
+### 7. **Evolution**
+The algorithm runs for a fixed number of generations:
+1. Create a random initial population
+2. For each generation:
+   - Evaluate the fitness of every individual
+   - Build the selection roulette
+   - Generate a new population through crossover and mutation
+   - Apply elitism
+3. Return the best solution found
 
 ---
 
-## 🚀 Como Executar o Projeto
+## 🚀 How to run
 
-### Pré-requisitos
-- **Java JDK 8** ou superior instalado
-- Arquivo `cidades.csv` no mesmo diretório dos arquivos `.java`
+### Prerequisites
+- **Java JDK 8** or later
+- `cidades.csv` in the same folder as the `.java` files
 
-### Passo 1: Compilar o Projeto
-Abra o terminal na pasta do projeto e execute:
+### Step 1: Compile
+Open a terminal in the project folder and run:
 
 ```bash
 javac AGtsp.java Cidade.java
 ```
 
-### Passo 2: Executar o Algoritmo
+### Step 2: Run the algorithm
 ```bash
 java AGtsp
 ```
 
-### Parâmetros Configuráveis
-No método `main()` da classe `AGtsp`, você pode ajustar os parâmetros:
+### Configurable parameters
+In the `main()` method of `AGtsp`, you can tune the parameters:
 
 ```java
 AGtsp ag = new AGtsp(
-    50,   // Tamanho da população
-    5,    // Probabilidade de mutação (5%)
-    10,   // Número de cruzamentos
-    100   // Número de gerações
+    50,   // Population size
+    5,    // Mutation probability (5%)
+    10,   // Number of crossovers
+    100   // Number of generations
 );
 ```
 
-**Recomendações:**
-- **População maior** (100-200): Maior diversidade, mas mais lento
-- **Mutação baixa** (2-10%): Evita convergência prematura
-- **Mais gerações** (500-1000): Melhores resultados, mas mais tempo
+**Recommendations:**
+- **Larger population** (100–200): more diversity, but slower
+- **Low mutation** (2–10%): avoids premature convergence
+- **More generations** (500–1000): better results, but more time
 
 ---
 
-## 📊 Exemplo de Saída
+## 📊 Sample output
 
 ```
 === População Inicial ===
@@ -195,74 +195,70 @@ Maceió -> Aracaju -> Salvador -> São Paulo
 Distância total: 524.67
 ```
 
+*(The program prints in Portuguese: "melhor distância" = best distance, "rota" = route.)*
+
 ---
 
-## 🔧 Personalização
+## 🔧 Customization
 
-### Adicionar Mais Cidades
-Edite o arquivo `cidades.csv` e adicione linhas no formato:
+### Add more cities
+Edit `cidades.csv` and add lines in the format:
 ```
-NomeDaCidade,coordenadaX,coordenadaY
+CityName,coordinateX,coordinateY
 ```
 
-### Alterar Operadores Genéticos
-- **Mutação**: Modifique o método `mutacao()` para implementar outras estratégias (inversão, inserção, etc.)
-- **Cruzamento**: Experimente outros operadores como OX (Order Crossover) ou CX (Cycle Crossover)
-- **Seleção**: Implemente torneio ou ranking em vez de roleta
+### Change the genetic operators
+- **Mutation**: change `mutacao()` to implement other strategies (inversion, insertion, etc.)
+- **Crossover**: try other operators such as OX (Order Crossover) or CX (Cycle Crossover)
+- **Selection**: implement tournament or ranking instead of roulette
 
-### Melhorar Performance
-- Implementar cache de fitness (evitar recalcular distâncias)
-- Paralelizar avaliação de fitness
-- Adicionar busca local (2-opt, 3-opt) após cruzamento
-
----
-
-## 📚 Conceitos Aplicados
-
-### Algoritmos Genéticos
-- **População**: Conjunto de soluções candidatas
-- **Cromossomo**: Representação de uma solução (permutação de cidades)
-- **Fitness**: Qualidade da solução (inverso da distância)
-- **Seleção**: Escolha de pais para reprodução
-- **Cruzamento**: Combinação de características dos pais
-- **Mutação**: Pequenas alterações aleatórias
-- **Elitismo**: Preservação das melhores soluções
-
-### Problema do Caixeiro Viajante (TSP)
-- **NP-Completo**: Não existe algoritmo eficiente para solução exata
-- **Heurísticas**: Algoritmos genéticos são uma abordagem meta-heurística
-- **Distância Euclidiana**: `d = √[(x₂-x₁)² + (y₂-y₁)²]`
+### Improve performance
+- Cache fitness values (avoid recomputing distances)
+- Parallelize fitness evaluation
+- Add local search (2-opt, 3-opt) after crossover
 
 ---
 
-## ⚠️ Limitações
+## 📚 Concepts applied
 
-- O algoritmo **não garante** a solução ótima global
-- Resultados variam entre execuções devido à aleatoriedade
-- Performance degrada com muitas cidades (>100)
-- Pode convergir prematuramente para ótimos locais
+### Genetic algorithms
+- **Population**: set of candidate solutions
+- **Chromosome**: representation of a solution (a permutation of cities)
+- **Fitness**: solution quality (inverse of the distance)
+- **Selection**: choosing parents for reproduction
+- **Crossover**: combining the parents' traits
+- **Mutation**: small random changes
+- **Elitism**: keeping the best solutions
 
----
-
-## 🎓 Aprendizados
-
-Este projeto demonstra:
-1. Como adaptar algoritmos genéticos para problemas de permutação
-2. Importância de operadores genéticos adequados ao problema
-3. Trade-off entre diversidade e convergência
-4. Aplicação prática de meta-heurísticas em problemas NP-Completos
-
----
-
-## 📝 Licença
-
-Projeto educacional desenvolvido para fins acadêmicos.
+### Traveling Salesman Problem (TSP)
+- **NP-hard**: no known efficient algorithm for the exact solution
+- **Heuristics**: genetic algorithms are a metaheuristic approach
+- **Euclidean distance**: `d = √[(x₂-x₁)² + (y₂-y₁)²]`
 
 ---
 
-## 👥 Autores
+## ⚠️ Limitations
 
-Desenvolvido como material didático para ensino de Algoritmos Genéticos aplicados ao TSP.
+- The algorithm **does not guarantee** the global optimum
+- Results vary between runs because of randomness
+- Performance degrades with many cities (>100)
+- It can converge prematurely to local optima
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+
+## 🎓 What I learned
+
+This project shows:
+1. How to adapt genetic algorithms to permutation problems
+2. Why genetic operators must fit the problem
+3. The trade-off between diversity and convergence
+4. A practical application of metaheuristics to NP-hard problems
+
+---
+
+## 📝 License
+
+Educational project developed for academic purposes.
+
+---
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -1,16 +1,16 @@
-# Padrões criacionais (GoF)
+# Creational patterns (GoF)
 
-Os cinco padrões criacionais do *Gang of Four*, cada um em seu pacote, com exemplos do cotidiano.
+The five *Gang of Four* creational patterns, each in its own package, with everyday examples.
 
-## Conceitos praticados
+## Concepts practiced
 
-- **Abstract Factory** — fabricantes (Asus, MSI) criam famílias de produtos (GPU e monitor)
-- **Builder** — construção fluente de um `Car` imutável
-- **Factory Method** — restaurantes que criam hambúrgueres de carne ou vegetarianos
-- **Prototype** — clonagem de veículos
-- **Singleton** — instância única *thread-safe* (`volatile` + *double-checked locking*)
+- **Abstract Factory** — manufacturers (Asus, MSI) create product families (GPU and monitor)
+- **Builder** — fluent construction of an immutable `Car`
+- **Factory Method** — restaurants that create beef or veggie burgers
+- **Prototype** — cloning vehicles
+- **Singleton** — *thread-safe* single instance (`volatile` + *double-checked locking*)
 
-## Tecnologias
+## Technologies
 
 Java
 
@@ -24,10 +24,10 @@ classDiagram
     Gpu <|.. MsiGpu
     Monitor <|.. AsusMonitor
     Monitor <|.. MsiMonitor
-    AsusManufacturer ..> AsusGpu : cria
-    AsusManufacturer ..> AsusMonitor : cria
-    MsiManufacturer ..> MsiGpu : cria
-    MsiManufacturer ..> MsiMonitor : cria
+    AsusManufacturer ..> AsusGpu : creates
+    AsusManufacturer ..> AsusMonitor : creates
+    MsiManufacturer ..> MsiGpu : creates
+    MsiManufacturer ..> MsiMonitor : creates
     class Company{
         <<abstract>>
         +createGpu()
@@ -35,18 +35,18 @@ classDiagram
     }
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out Abstract_Factory.Main
 ```
 
-> Repositório original: [`Creational-Design-Patterns`](https://github.com/Mateus-Oliveira-Monteiro/Creational-Design-Patterns) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Creational-Design-Patterns`](https://github.com/Mateus-Oliveira-Monteiro/Creational-Design-Patterns) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

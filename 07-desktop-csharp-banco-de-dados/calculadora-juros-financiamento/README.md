@@ -1,26 +1,26 @@
-# Calculadora de juros de financiamento
+# Loan interest calculator
 
-Aplicação Windows Forms que calcula parcela, total pago e total de juros de um financiamento pela **Tabela Price**.
+Windows Forms application that computes the installment, total paid and total interest of a loan using the **Price table** (French amortization).
 
-## Conceitos praticados
+## Concepts practiced
 
-- Windows Forms e eventos
-- Conversão e validação de entrada
-- Matemática financeira
+- Windows Forms and events
+- Input conversion and validation
+- Financial math
 
-## Tecnologias
+## Technologies
 
 C# · .NET Framework · Windows Forms
 
-## Fórmula usada
+## Formula
 
 $$PMT = PV \cdot \frac{i}{1-(1+i)^{-n}}$$
 
-onde **PV** é o valor financiado, **i** a taxa de juros mensal e **n** o número de parcelas.
+where **PV** is the financed amount, **i** the monthly interest rate and **n** the number of installments.
 
-## Como executar
+## How to run
 
-Abra o arquivo `.sln` no **Visual Studio** e execute com `F5`, ou pelo terminal com `dotnet run` na pasta do `.csproj` (projetos .NET Framework precisam do Visual Studio no Windows).
+Open the `.sln` file in **Visual Studio** and run with `F5`, or from the terminal with `dotnet run` in the `.csproj` folder (.NET Framework projects require Visual Studio on Windows).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

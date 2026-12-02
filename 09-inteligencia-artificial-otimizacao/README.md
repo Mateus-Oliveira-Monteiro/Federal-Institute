@@ -1,22 +1,22 @@
-# 09 · Inteligência artificial e otimização
+# 09 · Artificial intelligence and optimization
 
-Aprendizado de máquina supervisionado, visão computacional no navegador e meta-heurísticas.
+Supervised machine learning, in-browser computer vision and metaheuristics.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [Caixeiro viajante (AG)](caixeiro-viajante-ag) | Algoritmo genético com cromossomos de permutação | Java |
-| [Câncer de mama](cancer-de-mama-arvore-decisao) | Árvore de decisão no Breast Cancer Wisconsin | Python · scikit-learn |
-| [Detecção de máscara](deteccao-de-mascara) | Classificador de imagem pela webcam | TensorFlow.js |
+| [Traveling salesman (GA)](caixeiro-viajante-ag) | Genetic algorithm with permutation chromosomes | Java |
+| [Breast cancer](cancer-de-mama-arvore-decisao) | Decision tree on Breast Cancer Wisconsin | Python · scikit-learn |
+| [Face mask detection](deteccao-de-mascara) | Webcam image classifier | TensorFlow.js |
 
-## Algoritmo genético (TSP)
+## Genetic algorithm (TSP)
 
 ```mermaid
 flowchart LR
-    I[População inicial<br/>rotas aleatórias] --> A[Avaliação<br/>distância total] --> S[Seleção] --> C[Crossover<br/>de permutação] --> M[Mutação<br/>troca de cidades] --> A
-    A -- critério de parada --> F([Melhor rota])
+    I[Initial population<br/>random routes] --> A[Evaluation<br/>total distance] --> S[Selection] --> C[Permutation<br/>crossover] --> M[Mutation<br/>city swap] --> A
+    A -- stop criterion --> F([Best route])
 ```
 
-Projetos mais completos de IA e otimização ficam em repositórios próprios: [Nuclei-Segmentation-AI](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI), [adult-income-classificacao](https://github.com/Mateus-Oliveira-Monteiro/adult-income-classificacao), [knapsack_heuristics](https://github.com/Mateus-Oliveira-Monteiro/knapsack_heuristics) e [tp-ceap-anomalias](https://github.com/Mateus-Oliveira-Monteiro/tp-ceap-anomalias).
+More complete AI and optimization projects live in their own repositories: [Nuclei-Segmentation-AI](https://github.com/Mateus-Oliveira-Monteiro/Nuclei-Segmentation-AI), [adult-income-classificacao](https://github.com/Mateus-Oliveira-Monteiro/adult-income-classificacao), [knapsack_heuristics](https://github.com/Mateus-Oliveira-Monteiro/knapsack_heuristics) and [tp-ceap-anomalias](https://github.com/Mateus-Oliveira-Monteiro/tp-ceap-anomalias).
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)

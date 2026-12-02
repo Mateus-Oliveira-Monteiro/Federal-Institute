@@ -1,21 +1,21 @@
-# Loja de carros — v3
+# Car dealership — v3
 
-Terceira iteração com ajustes de layout e conteúdo.
+Third iteration with layout and content tweaks.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Refinamento visual
-- Reuso de estilos
+- Visual refinement
+- Reusing styles
 
-## Tecnologias
+## Technologies
 
 HTML · CSS
 
-## Como executar
+## How to run
 
-Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente.
+Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Repositório original: [`loja-carros-3`](https://github.com/Mateus-Oliveira-Monteiro/loja-carros-3) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`loja-carros-3`](https://github.com/Mateus-Oliveira-Monteiro/loja-carros-3) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

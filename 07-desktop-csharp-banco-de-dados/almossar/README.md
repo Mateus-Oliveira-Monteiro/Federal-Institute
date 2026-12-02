@@ -1,23 +1,23 @@
-# AlMossar — Reservas de restaurante
+# AlMossar — Restaurant reservations
 
-Aplicação desktop para um restaurante fictício: login, reserva de mesas, listagem com filtro por nome, edição e exclusão de reservas, tudo integrado a um banco MySQL.
+Desktop application for a fictional restaurant: login, table reservations, list with name filter, editing and deleting reservations, all backed by a MySQL database.
 
-## Conceitos praticados
+## Concepts practiced
 
 - Windows Forms
-- Integração C# + MySQL (ADO.NET / MySql.Data)
-- CRUD com filtros
-- Modelagem relacional
+- C# + MySQL integration (ADO.NET / MySql.Data)
+- CRUD with filters
+- Relational modeling
 
-## Tecnologias
+## Technologies
 
 C# · .NET Framework · Windows Forms · MySQL
 
-## Modelo de dados
+## Data model
 
 ```mermaid
 erDiagram
-    MESA ||--o{ RESERVA : recebe
+    MESA ||--o{ RESERVA : receives
     MESA {
         int idMesa
         string tipo
@@ -36,21 +36,21 @@ erDiagram
     }
 ```
 
-## Telas
+## Screens
 
 <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/3bab975c-a210-49a9-9af4-87d6d8cb64d3" width="400"> <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/3d25faf3-500c-4b46-b918-ac4f2b92e18f" width="400">
 <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/713c58cb-92de-4b47-875b-c63f5a23d8ec" width="400"> <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/c3e10285-176b-41e6-8022-788233da6afb" width="400">
 
-## Como executar
+## How to run
 
-1. Importe `AlMossar dump.sql` no MySQL.
-2. Abra `SistemaCadastro.sln` no Visual Studio, ajuste a string de conexão e execute.
+1. Import `AlMossar dump.sql` into MySQL.
+2. Open `SistemaCadastro.sln` in Visual Studio, adjust the connection string and run.
 
-## Equipe
+## Team
 
 [Mateus Monteiro](https://github.com/Mateus-Oliveira-Monteiro) · [Leonardo de Paiva](https://github.com/LeonardoBrandao01)
 
-> Repositório original: [`AlMossar`](https://github.com/Mateus-Oliveira-Monteiro/AlMossar) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`AlMossar`](https://github.com/Mateus-Oliveira-Monteiro/AlMossar) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

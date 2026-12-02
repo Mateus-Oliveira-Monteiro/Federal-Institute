@@ -1,37 +1,37 @@
-# Algoritmos de ordenação genéricos
+# Generic sorting algorithms
 
-Implementação genérica de Bubble Sort, Selection Sort e Insertion Sort com contagem de comparações, ordenando inteiros aleatórios e objetos `Pessoa`.
+Generic implementation of Bubble Sort, Selection Sort and Insertion Sort with comparison counting, sorting random integers and `Pessoa` objects.
 
-## Conceitos praticados
+## Concepts practiced
 
-- *Generics* e `Comparator<T>` / `Comparable<T>`
-- Contagem de comparações para analisar custo
-- Ordenação de objetos por critérios diferentes (nome, data de nascimento)
+- *Generics* and `Comparator<T>` / `Comparable<T>`
+- Counting comparisons to analyze cost
+- Sorting objects by different criteria (name, birth date)
 
-## Tecnologias
+## Technologies
 
 Java · NetBeans
 
-## Complexidade
+## Complexity
 
-| Algoritmo | Melhor caso | Caso médio | Pior caso | Estável |
+| Algorithm | Best case | Average case | Worst case | Stable |
 |---|---|---|---|---|
 | Bubble Sort | O(n) | O(n²) | O(n²) | ✔ |
 | Selection Sort | O(n²) | O(n²) | O(n²) | ✘ |
 | Insertion Sort | O(n) | O(n²) | O(n²) | ✔ |
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out javassortaula.JavasSortAula
 ```
 
-> Repositório original: [`Java-Sorts`](https://github.com/Mateus-Oliveira-Monteiro/Java-Sorts) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Java-Sorts`](https://github.com/Mateus-Oliveira-Monteiro/Java-Sorts) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

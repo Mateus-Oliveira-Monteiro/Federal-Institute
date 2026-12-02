@@ -1,13 +1,13 @@
-# 07 · Desktop (C#) e banco de dados
+# 07 · Desktop (C#) and databases
 
-Aplicações Windows Forms, uma delas integrada a MySQL.
+Windows Forms applications, one of them backed by MySQL.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [AlMossar](almossar) | Reservas de mesas de restaurante com login | C# · WinForms · MySQL |
-| [Calculadora de financiamento](calculadora-juros-financiamento) | Parcela e juros pela Tabela Price | C# · WinForms |
+| [AlMossar](almossar) | Restaurant table reservations with login | C# · WinForms · MySQL |
+| [Loan calculator](calculadora-juros-financiamento) | Installment and interest with the Price table | C# · WinForms |
 
 
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)

@@ -1,60 +1,60 @@
-# Exercício: Representação Externa de Dados em Java
+# Exercise: External Data Representation in Java
 
-Este projeto implementa soluções de serialização e desserialização em Java utilizando três tecnologias modernas: **Protocol Buffers (Protobuf)**, **Apache Avro** e **MessagePack**. O projeto reutiliza as classes POJOs `Person` e `Address` apresentadas no tutorial original para os testes.
+This project implements serialization and deserialization in Java with three modern technologies: **Protocol Buffers (Protobuf)**, **Apache Avro** and **MessagePack**. It reuses the `Person` and `Address` POJOs from the original tutorial for the tests.
 
-## Tecnologias Utilizadas
-Para cumprir o requisito da atividade de utilizar os POJOs inalterados, o projeto faz uso de abordagens nativas/reflexivas das respectivas bibliotecas para evitar passos de compilação de código extra, preservando as classes de negócio limpas.
+## Technologies used
+The assignment required keeping the POJOs unchanged, so the project uses each library's native/reflective approach. That avoids extra code-generation steps and keeps the business classes clean.
 
-As bibliotecas (dependências) utilizadas neste projeto (configuradas no `pom.xml`) são:
-- **Protobuf (via Protostuff)**: `protostuff-core` e `protostuff-runtime` (v1.8.0). O Protostuff foi escolhido pois permite serializar POJOs em Java diretamente no formato Protobuf através de esquemas gerados em tempo de execução, cumprindo perfeitamente a restrição de utilizar as classes POJOs originais sem precisar escrever arquivos `.proto` e gerar código.
-- **Apache Avro**: `avro` (v1.11.3). Utilizou-se o módulo de Reflection (`ReflectData`) para mapear o POJO em tempo de execução, dispensando a escrita prévia de um arquivo de esquema (`.avsc`).
-- **MessagePack**: `jackson-dataformat-msgpack` (v0.9.3) e `jackson-databind`. O MessagePack possui excelente integração com a biblioteca Jackson (bastante comum em APIs Java), permitindo o uso com POJOs sem esforço.
+The libraries (dependencies) used in this project, configured in `pom.xml`, are:
+- **Protobuf (via Protostuff)**: `protostuff-core` and `protostuff-runtime` (v1.8.0). Protostuff was chosen because it serializes Java POJOs directly into the Protobuf format using schemas generated at runtime. That meets the constraint of using the original POJOs without writing `.proto` files or generating code.
+- **Apache Avro**: `avro` (v1.11.3). The reflection module (`ReflectData`) maps the POJO at runtime, so no schema file (`.avsc`) has to be written beforehand.
+- **MessagePack**: `jackson-dataformat-msgpack` (v0.9.3) and `jackson-databind`. MessagePack integrates very well with Jackson (common in Java APIs), so it works with POJOs effortlessly.
 
-## Tutorial Curto de Implementação e Utilização
+## Short implementation and usage tutorial
 
-### Como Utilizar e Executar
-O projeto foi construído utilizando **Maven** para o gerenciamento fácil das bibliotecas.
+### How to use and run
+The project is built with **Maven** to manage the libraries easily.
 
-**1. Requisitos:**
-- Java Development Kit (JDK) 11 ou superior.
-- Apache Maven instalado no sistema (ou através do uso de IDEs como Eclipse, IntelliJ ou VS Code, que o possuem integrado).
+**1. Requirements:**
+- Java Development Kit (JDK) 11 or later.
+- Apache Maven installed (or an IDE with it built in, such as Eclipse, IntelliJ or VS Code).
 
-**2. Importação e Execução na IDE:**
-- Abra a sua IDE preferida.
-- Selecione a opção para importar um projeto existente (ou "Abrir Projeto") e escolha o diretório `exercicio_serializacao` onde está o arquivo `pom.xml`.
-- A IDE irá baixar as bibliotecas automaticamente.
-- Para rodar os testes de cada tecnologia, execute a classe `Main.java` localizada em cada um dos pacotes:
+**2. Import and run in the IDE:**
+- Open your IDE.
+- Import an existing project (or "Open Project") and choose the `exercicio_serializacao` folder, where `pom.xml` lives.
+- The IDE downloads the libraries automatically.
+- To run each technology's test, run the `Main.java` class in each package:
   - `br.edu.ifsuldeminas.mch.sd.protobuf.Main`
   - `br.edu.ifsuldeminas.mch.sd.avro.Main`
   - `br.edu.ifsuldeminas.mch.sd.messagepack.Main`
 
-Cada classe `Main` irá gerar um arquivo binário no diretório raiz do projeto (`person.protobuf`, `person.avro`, `person.msgpack`), recuperará os dados do arquivo gerado e imprimirá os resultados no console.
+Each `Main` class writes a binary file to the project root (`person.protobuf`, `person.avro`, `person.msgpack`), reads the data back from it and prints the results to the console.
 
 ---
 
-## Perguntas e Respostas
+## Questions and answers
 
-### Quais vantagens e desvantagens cada tecnologia apresenta?
+### What are the pros and cons of each technology?
 - **Protocol Buffers (Protobuf):**
-  - *Vantagens*: Muito compacto, leitura e gravação extremamente rápidas. Fortemente tipado com verificação de contrato (retrocompatível).
-  - *Desvantagens*: A implementação oficial exige definição prévia de esquemas `.proto` e geração de código (o que torna a integração inicial mais custosa), e o código gerado pelo Google não é um POJO simples (problema evitado aqui usando *Protostuff*).
+  - *Pros*: very compact, with extremely fast reads and writes. Strongly typed with contract checking (backward compatible).
+  - *Cons*: the official implementation requires defining `.proto` schemas and generating code up front, which makes the initial integration more costly. Google's generated code is also not a plain POJO (a problem avoided here by using *Protostuff*).
 - **Apache Avro:**
-  - *Vantagens*: Os esquemas acompanham os arquivos de dados (tornando os dados autodescritivos), o que é vital para arquivos grandes como data lakes. Permite evolução de dados sem precisar recompilar código. Forte suporte para reflexão (Reflection).
-  - *Desvantagens*: Adiciona *overhead* (tamanho adicional) de armazenamento do esquema nos arquivos, o que não o torna a opção mais compacta ao enviar apenas 1 único registro (como em requisições web isoladas), a não ser que um registro externo de esquemas seja usado.
+  - *Pros*: schemas travel with the data files, which makes the data self-describing. That is vital for large files such as data lakes. Data can evolve without recompiling code, and reflection support is strong.
+  - *Cons*: storing the schema in the files adds *overhead*. That makes Avro not the most compact option when sending a single record (as in isolated web requests), unless an external schema registry is used.
 - **MessagePack:**
-  - *Vantagens*: Funciona essencialmente como um JSON em formato binário, não requerendo esquemas ou contratos. É extremamente fácil e flexível para se implementar do zero (principalmente em linguagens dinâmicas ou usando Jackson).
-  - *Desvantagens*: Não garante tipagem rígida estrutural e contrato em APIs complexas (dificulta auditorias de schema). Ocupa marginalmente mais espaço em alguns casos por guardar o nome de chaves.
+  - *Pros*: essentially a binary JSON that needs no schemas or contracts. It is very easy and flexible to implement from scratch, especially in dynamic languages or with Jackson.
+  - *Cons*: it does not enforce strict structural typing or contracts in complex APIs, which makes schema auditing harder. In some cases it takes slightly more space because it stores key names.
 
-### Em quais tipos de sistemas cada formato costuma ser utilizado?
-- **Protobuf**: Altamente utilizado na comunicação interna de microsserviços (especialmente através do framework **gRPC**), aplicativos móveis onde o payload deve ser muito baixo, e sistemas de alta performance.
-- **Apache Avro**: Quase que um padrão na indústria de **Big Data** (Hadoop, Apache Spark) e infraestrutura de mensageria em massa e streaming de eventos (Apache Kafka).
-- **MessagePack**: Muito utilizado em caches rápidos (como **Redis**), trocas de dados simples em IoT, e como "Drop-in replacement" (substituto direto) quando a aplicação usa JSON mas os desenvolvedores desejam maior economia de largura de banda sem perder a flexibilidade de dados dinâmicos.
+### In which kinds of systems is each format usually used?
+- **Protobuf**: widely used for internal microservice communication (especially with the **gRPC** framework), mobile apps where payloads must be tiny, and high-performance systems.
+- **Apache Avro**: almost a standard in **Big Data** (Hadoop, Apache Spark) and in large-scale messaging and event streaming infrastructure (Apache Kafka).
+- **MessagePack**: common in fast caches (such as **Redis**), simple IoT data exchange, and as a *drop-in replacement* when an application uses JSON but the developers want to save bandwidth without losing the flexibility of dynamic data.
 
-### Qual formato gerou o menor arquivo?
-Historicamente e em nível estrutural, **Protobuf** gera o menor arquivo por utilizar Varints (inteiros de tamanhos variáveis) e referenciar os campos apenas por índices numéricos (tags), abandonando as chaves de string. MessagePack fica logo atrás (pois inclui nomes das propriedades/chaves em binário ou tipos explícitos). Avro, ao salvar um registro em disco como no nosso teste usando `DataFileWriter`, embutirá o esquema (schema) no cabeçalho do arquivo, tornando o seu tamanho final maior para 1 único objeto, mas sua taxa de compressão domina se fosse um lote de milhares de instâncias daquele esquema.
+### Which format produced the smallest file?
+Structurally, **Protobuf** produces the smallest file because it uses varints (variable-length integers) and identifies fields only by numeric tags instead of string keys. MessagePack comes right after, since it includes the property/key names in binary or explicit types. Avro, when saving a record to disk with `DataFileWriter` as in this test, embeds the schema in the file header. That makes the file larger for a single object, but its compression rate wins for batches of thousands of instances of the same schema.
 
-### Qual formato foi mais simples de implementar?
-**MessagePack** foi o mais simples, pois a integração com o *Jackson ObjectMapper* requereu praticamente a mesma codificação utilizada para serializar um JSON clássico, sem envolver classes complexas, esquemas ou reflection workers.
+### Which format was the easiest to implement?
+**MessagePack** was the easiest: integrating it with Jackson's *ObjectMapper* took practically the same code used to serialize regular JSON, with no complex classes, schemas or reflection workers.
 
-### Qual formato parece mais adequado para Sistemas Distribuídos modernos?
-Depende do tipo de comunicação do Sistema Distribuído, mas, no geral, o **Protocol Buffers (Protobuf)** é tido como o mais adequado para microsserviços modernos. Seu tamanho enxuto otimiza banda, ele é fortemente tipado garantindo que times distintos obedeçam a um mesmo contrato, e forma o pilar de tecnologias de ponta como o *gRPC*. Para data streams assíncronos (ex: barramento de eventos no Kafka), o **Apache Avro** seria o vencedor.
+### Which format seems best suited for modern distributed systems?
+It depends on the type of communication, but overall **Protocol Buffers (Protobuf)** is considered the best fit for modern microservices. Its small size saves bandwidth, strong typing ensures different teams follow the same contract, and it underpins cutting-edge technologies such as *gRPC*. For asynchronous data streams (e.g. an event bus on Kafka), **Apache Avro** would be the winner.

@@ -1,53 +1,52 @@
-# Calculadora RMI
+# RMI Calculator
 
-Este projeto implementa uma Calculadora Remota utilizando **Java RMI** (Remote Method Invocation). O projeto consiste em um servidor que realiza operações matemáticas complexas e um cliente com uma interface gráfica (GUI) moderna e agradável construída em Java Swing.
+A remote calculator built with **Java RMI** (Remote Method Invocation). The project has a server that performs the math operations and a client with a clean graphical interface (GUI) built in Java Swing.
 
-## Operações Suportadas
-Além das operações básicas (Adição, Subtração, Multiplicação, Divisão), a calculadora também suporta:
-- **Raiz (√)**: Calcula a raiz de um radicando por um índice.
-- **Potência (^)**: Calcula a base elevada ao expoente.
-- **Porcentagem (%)**: Calcula a porcentagem de um valor.
-- **Módulo (Mod)**: Retorna o resto da divisão.
-- **Fatorial (n!)**: Calcula o fatorial de um número inteiro (com tratamento para limites e números negativos).
-- **Conversão de Base (Dec, Bin, Hex)**: Converte o número atual no display entre as bases Decimal, Binária e Hexadecimal utilizando os botões de seleção ("radio buttons").
+## Supported operations
+Besides the basic operations (addition, subtraction, multiplication, division), the calculator supports:
+- **Root (√)**: the root of a radicand for a given index.
+- **Power (^)**: base raised to an exponent.
+- **Percentage (%)**: percentage of a value.
+- **Modulo (Mod)**: remainder of a division.
+- **Factorial (n!)**: factorial of an integer (with handling of limits and negative numbers).
+- **Base conversion (Dec, Bin, Hex)**: converts the number on the display between decimal, binary and hexadecimal using radio buttons.
 
-## Estrutura dos Arquivos
-- `ICalculator.java`: A interface remota que define os métodos disponíveis.
-- `CalculatorImpl.java`: A implementação dos métodos matemáticos.
-- `CalculatorServer.java`: O servidor RMI que registra o serviço para ser consumido.
-- `CalculatorClientGUI.java`: A interface gráfica Swing que se conecta ao servidor.
+## Files
+- `ICalculator.java`: the remote interface that defines the available methods.
+- `CalculatorImpl.java`: the implementation of the math methods.
+- `CalculatorServer.java`: the RMI server that registers the service.
+- `CalculatorClientGUI.java`: the Swing interface that connects to the server.
 
-## Pré-requisitos
-- **Java Development Kit (JDK)** versão 8 ou superior instalado.
-- Certifique-se de que os comandos `javac` e `java` estão acessíveis via linha de comando (terminal).
+## Prerequisites
+- **Java Development Kit (JDK)** 8 or later.
+- The `javac` and `java` commands available on the command line.
 
-## Como Executar
+## How to run
 
-Abra um terminal na pasta do projeto e siga os passos abaixo:
+Open a terminal in the project folder and follow the steps below.
 
-### 1. Compilar os Códigos
-Compile todos os arquivos Java utilizando:
+### 1. Compile
 ```bash
 javac *.java
 ```
 
-### 2. Iniciar o Servidor
-Execute a classe do servidor. Isso iniciará o `rmiregistry` internamente na porta `1099` e vinculará a calculadora remota.
+### 2. Start the server
+This starts `rmiregistry` internally on port `1099` and binds the remote calculator.
 ```bash
 java CalculatorServer
 ```
-Você deverá ver a mensagem: `Servidor RMI da Calculadora pronto e aguardando conexões.`
+You should see the message `Servidor RMI da Calculadora pronto e aguardando conexões.` ("RMI calculator server ready and waiting for connections").
 
-### 3. Iniciar o Cliente
-Abra **um novo terminal** na mesma pasta e execute a classe do cliente:
+### 3. Start the client
+Open **a new terminal** in the same folder and run:
 ```bash
 java CalculatorClientGUI
 ```
 
-A interface gráfica da calculadora deverá abrir, e você poderá interagir com as operações!
+The calculator window opens and you can use all the operations.
 
-## Considerações sobre a Interface Gráfica
-A interface foi construída seguindo uma estética estilo "Dark Mode" ou visual limpo e sem bordas (`flat design`), buscando simular as calculadoras nativas de sistemas operacionais modernos, mesmo usando recursos nativos limitados do Java Swing.
+## About the interface
+The interface follows a dark, borderless *flat design* that mimics the native calculators of modern operating systems, even with Java Swing's limited native resources.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

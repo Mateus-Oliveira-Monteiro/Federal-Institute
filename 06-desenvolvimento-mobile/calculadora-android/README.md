@@ -1,23 +1,23 @@
-# Calculadora Android
+# Android calculator
 
-Calculadora com layout em grade que avalia expressões completas usando a biblioteca **exp4j**.
+Grid-layout calculator that evaluates full expressions using the **exp4j** library.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Activities e `View.OnClickListener`
-- Layouts XML
-- Avaliação de expressões matemáticas
-- Logs com `Log.d`
+- Activities and `View.OnClickListener`
+- XML layouts
+- Evaluating math expressions
+- Logging with `Log.d`
 
-## Tecnologias
+## Technologies
 
 Java · Android SDK · exp4j
 
-## Como executar
+## How to run
 
-Abra a pasta no **Android Studio**, aguarde a sincronização do Gradle e execute em um emulador ou dispositivo (`Run ▶`).
+Open the folder in **Android Studio**, wait for the Gradle sync and run it on an emulator or device (`Run ▶`).
 
-> Repositório original: [`calculadora_android`](https://github.com/Mateus-Oliveira-Monteiro/calculadora_android) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`calculadora_android`](https://github.com/Mateus-Oliveira-Monteiro/calculadora_android) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

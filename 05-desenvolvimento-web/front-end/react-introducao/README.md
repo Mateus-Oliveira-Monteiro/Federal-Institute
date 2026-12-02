@@ -1,26 +1,26 @@
-# Introdução ao React — Cliente de classificação Iris
+# Intro to React — Iris classification client
 
-Projeto React + Vite com um contador e um formulário que envia medidas de sépala e pétala para uma API de classificação (dataset Iris) via `axios`.
+React + Vite project with a counter and a form that sends sepal and petal measurements to a classification API (Iris dataset) via `axios`.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Componentes funcionais e `useState`
-- Formulários controlados
-- Requisições HTTP com `axios`
-- Bootstrap no React
+- Function components and `useState`
+- Controlled forms
+- HTTP requests with `axios`
+- Bootstrap in React
 
-## Tecnologias
+## Technologies
 
 React · Vite · JavaScript · Bootstrap
 
-## Como executar
+## How to run
 
 ```bash
 npm install
 npm run dev
 ```
 
-> Repositório original: [`react-eloy`](https://github.com/Mateus-Oliveira-Monteiro/react-eloy) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`react-eloy`](https://github.com/Mateus-Oliveira-Monteiro/react-eloy) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

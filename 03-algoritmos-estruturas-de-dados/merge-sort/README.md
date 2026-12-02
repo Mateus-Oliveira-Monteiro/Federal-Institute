@@ -1,14 +1,14 @@
 # Merge Sort
 
-Ordenação por intercalação (divisão e conquista) implementada de forma recursiva.
+Recursive merge sort (divide and conquer).
 
-## Conceitos praticados
+## Concepts practiced
 
-- Recursão
-- Divisão e conquista
-- Intercalação de subvetores ordenados — O(n log n)
+- Recursion
+- Divide and conquer
+- Merging sorted subarrays — O(n log n)
 
-## Tecnologias
+## Technologies
 
 Java
 
@@ -25,18 +25,18 @@ flowchart TD
     K & L --> M["[3, 9, 10, 27, 38, 43, 82]"]
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out MergeSort
 ```
 
-> Repositório original: [`Merge-Sort`](https://github.com/Mateus-Oliveira-Monteiro/Merge-Sort) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Merge-Sort`](https://github.com/Mateus-Oliveira-Monteiro/Merge-Sort) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

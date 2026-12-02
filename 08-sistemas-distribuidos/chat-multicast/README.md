@@ -1,48 +1,48 @@
-# Projeto Chat Multicast / UDP / TCP - Sistemas Distribuídos
+# Multicast / UDP / TCP Chat — Distributed Systems
 
-Este projeto é uma evolução final do chat que agora suporta **IP Multicast**, permitindo uma comunicação grupal na rede, onde vários peers podem interagir com a mesma janela de conversas simultaneamente, além de manter o suporte retroativo a TCP e UDP.
+The final evolution of the chat adds **IP Multicast**, enabling group communication on the network: several peers can talk in the same conversation window at the same time. TCP and UDP are still supported.
 
-## Estrutura
-- **`MulticastReceiver` e `MulticastSender`**: Novas implementações de Sockets e Receivers que invocam `joinGroup()` em um `InetAddress` para participar do grupo Multicast e ler as mensagens enviadas usando Threads, sem bloquear a interface gráfica principal.
-- **`ChatFactory`**: Modificado levemente (overload adicional) para instanciar as conexões Multicast.
-- **`ChatGUI`**: O cliente Swing que agora inclui o ComboBox de Protocolo (UDP, TCP, Multicast). O formato de envio para Multicast agora anexa `[Nickname] texto` antes de converter para Array de Bytes com `getBytes()`.
+## Structure
+- **`MulticastReceiver` and `MulticastSender`**: new socket and receiver implementations that call `joinGroup()` on an `InetAddress` to join the multicast group and read messages on threads, without blocking the main GUI.
+- **`ChatFactory`**: slightly modified (an extra overload) to create multicast connections.
+- **`ChatGUI`**: the Swing client, now with a protocol ComboBox (UDP, TCP, Multicast). For multicast, the message is sent as `[Nickname] text` before being converted to a byte array with `getBytes()`.
 
 ---
 
-## Como compilar e executar (Laboratório do IFSULDEMINAS)
+## How to build and run (IFSULDEMINAS lab)
 
-Assim como antes, testar o protocolo Multicast exige que todos os computadores do laboratório estejam conectados na mesma rede local que permita tráfego Multicast.
+As before, testing multicast requires all lab computers to be on the same local network, and the network must allow multicast traffic.
 
-### 1. Compilação
-Abra o terminal (Prompt de Comando ou PowerShell no Windows / Terminal no Linux) na pasta raiz deste projeto (`ChatMulticast` na sua Área de Trabalho) e execute o comando abaixo para compilar todos os arquivos Java:
+### 1. Build
+Open a terminal (Command Prompt or PowerShell on Windows / Terminal on Linux) in the project's root folder (`ChatMulticast`) and compile all Java files:
 
 ```bash
 javac -d out src/br/edu/ifsuldeminas/sd/chat/*.java src/br/edu/ifsuldeminas/sd/chat/client/*.java
 ```
-Este comando compilará os arquivos fonte inserindo os binários (`.class`) criados dentro da pasta `out`.
+This compiles the sources and puts the generated binaries (`.class`) in the `out` folder.
 
-*(Nota para Windows: Se preferir, pode usar `\` nas barras de diretório: `javac -d out src\br\edu\ifsuldeminas\sd\chat\*.java ...`)*
+*(Windows note: you can also use `\` as the path separator: `javac -d out src\br\edu\ifsuldeminas\sd\chat\*.java ...`)*
 
-### 2. Execução
-Na máquina que irá executar o sistema, inicie a aplicação com o seguinte comando (estando ainda na pasta raiz do projeto):
+### 2. Run
+On the machine that will run the system, start the application (still in the project's root folder):
 
 ```bash
 java -cp out br.edu.ifsuldeminas.sd.chat.client.ChatGUI
 ```
 
-### 3. Como testar no grupo Multicast com a turma
+### 3. Testing the multicast group with the class
 
-Você pode ter quantas pessoas quiser logadas e comunicando no mesmo IP e Porta Multicast.
+Any number of people can join and talk on the same multicast IP and port.
 
-**Configuração Geral (Todos os Alunos):**
-- **Seu Nickname:** Escolha um nome legal (Ex: Aluno A)
-- **Protocolo:** Escolha a opção **Multicast** no ComboBox. 
-- **IP Destino/Grupo:** Insira um IP de classe D reservado (O padrão na caixa já estará como `224.0.0.1`, todos podem usar esse).
-- **Porta Remota/Grupo:** Escolham juntos uma porta (Ex: `1026`). *Importante:* Todos da turma/grupo devem usar exatamente essa porta.
-- A **Porta Local** será desabilitada, pois as mensagens Multicast saem e entram na porta designada para o grupo.
-- Clique em **Conectar**.
+**Settings (every student):**
+- **Nickname:** pick a name (e.g. Student A).
+- **Protocol:** choose **Multicast** in the ComboBox.
+- **Destination/group IP:** a reserved class D IP (the default in the field is `224.0.0.1`, which everyone can use).
+- **Remote/group port:** agree on a port (e.g. `1026`). *Important:* everyone in the group must use exactly the same port.
+- The **local port** field is disabled, because multicast messages go out and come in through the group's port.
+- Click **Conectar**.
 
-Agora todas as mensagens que um membro enviar vão aparecer no chat de todo mundo da rede logado no mesmo grupo! O Multicast do Java irá retransmitir os pacotes (Datagramas) enviados para todos os inscritos naquele IP de grupo.
+Every message a member sends now shows up in the chat of everyone on the network who joined the same group. Java's multicast delivers the packets (datagrams) to all subscribers of that group IP.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

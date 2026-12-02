@@ -1,38 +1,38 @@
 # Facebook CRUD
 
-Mini rede social com cadastro de usuários e posts, login com filtro de sessão e persistência em MySQL usando o padrão DAO.
+Mini social network with user and post registration, login with a session filter and MySQL persistence using the DAO pattern.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Arquitetura **MVC** com Servlets e JSP
-- Padrão **DAO** com `DAOFactory`
-- Filtro de autenticação (`LoginFilter`)
-- JDBC com `PreparedStatement`
+- **MVC** architecture with Servlets and JSP
+- **DAO** pattern with `DAOFactory`
+- Authentication filter (`LoginFilter`)
+- JDBC with `PreparedStatement`
 
-## Tecnologias
+## Technologies
 
 Java · Servlet/JSP · JSTL · MySQL · Tomcat
 
-## Arquitetura
+## Architecture
 
 ```mermaid
 flowchart LR
-    B[Navegador] -- HTTP --> C[Controllers<br/>HttpServlet]
+    B[Browser] -- HTTP --> C[Controllers<br/>HttpServlet]
     C --> F{{LoginFilter}}
     C --> D[DAOs<br/>DAOFactory]
     D --> DB[(MySQL)]
-    C -- forward --> V[Views JSP + JSTL]
+    C -- forward --> V[JSP + JSTL views]
     V --> B
 ```
 
-## Como executar
+## How to run
 
-1. Importe o projeto no **Eclipse** (Dynamic Web Project) ou no IntelliJ.
-2. Crie o banco MySQL com o script SQL do projeto.
-3. Ajuste usuário e senha na fábrica de conexões.
-4. Rode em um **Apache Tomcat 10+** e acesse `http://localhost:8080/<projeto>`.
+1. Import the project into **Eclipse** (Dynamic Web Project) or IntelliJ.
+2. Create the MySQL database with the project's SQL script.
+3. Set the user and password in the connection factory.
+4. Run it on **Apache Tomcat 10+** and open `http://localhost:8080/<project>`.
 
-> Repositório original: [`Facebook-CRUD`](https://github.com/Mateus-Oliveira-Monteiro/Facebook-CRUD) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`Facebook-CRUD`](https://github.com/Mateus-Oliveira-Monteiro/Facebook-CRUD) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../../README.md) · [🏠 Início](../../../README.md)
+[⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

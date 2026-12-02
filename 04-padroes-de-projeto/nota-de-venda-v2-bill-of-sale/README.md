@@ -1,28 +1,28 @@
-# Nota de venda v2 — Bill of Sale
+# Bill of sale v2
 
-Variação com carrinho (`Cart`) e cálculo do total isolado em uma interface `CalculateTotal`.
+Variation with a shopping cart (`Cart`) and the total calculation isolated in a `CalculateTotal` interface.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Responsabilidade única
-- Interface para a regra de cálculo
+- Single responsibility
+- Interface for the calculation rule
 
-## Tecnologias
+## Technologies
 
 Java
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
 java -cp out view.Main
 ```
 
-> Repositório original: [`bill-of-sale`](https://github.com/Mateus-Oliveira-Monteiro/bill-of-sale) (histórico de commits preservado aqui via `git subtree`).
+> Original repository: [`bill-of-sale`](https://github.com/Mateus-Oliveira-Monteiro/bill-of-sale) (commit history preserved here via `git subtree`).
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

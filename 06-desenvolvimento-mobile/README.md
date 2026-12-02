@@ -1,15 +1,15 @@
-# 06 · Desenvolvimento mobile
+# 06 · Mobile development
 
-Aplicativos Android nativos em Java e um primeiro estudo de Flutter.
+Native Android apps in Java and a first Flutter study.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [Calculadora Android](calculadora-android) | Calculadora com avaliação de expressões | Java · Android |
-| [Constraint Layouts](constraint-layouts) | Telas com ConstraintLayout e Intents | Java · Android |
-| [U-Train v1](u-train-v1) | App de treinos em equipe com SQLite | Java · Android · SQLite |
-| [Estudo de Flutter](estudo-flutter) | Primeiro app Flutter | Dart · Flutter |
+| [Android calculator](calculadora-android) | Calculator with expression evaluation | Java · Android |
+| [Constraint Layouts](constraint-layouts) | Screens with ConstraintLayout and Intents | Java · Android |
+| [U-Train v1](u-train-v1) | Team workout app with SQLite | Java · Android · SQLite |
+| [Flutter study](estudo-flutter) | First Flutter app | Dart · Flutter |
 
-A versão 2 do U-Train, que consome a API REST da Wger com Retrofit, está em [U_train_v2](https://github.com/Mateus-Oliveira-Monteiro/U_train_v2). O projeto Flutter mais completo, o Flower Killer com IoT, está em [Flowers](https://github.com/Mateus-Oliveira-Monteiro/Flowers).
+Version 2 of U-Train, which consumes the Wger REST API with Retrofit, is in [U_train_v2](https://github.com/Mateus-Oliveira-Monteiro/U_train_v2). The most complete Flutter project, Flower Killer with IoT, is in [Flowers](https://github.com/Mateus-Oliveira-Monteiro/Flowers).
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)

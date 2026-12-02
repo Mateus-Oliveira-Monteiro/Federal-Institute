@@ -1,31 +1,31 @@
-# Lista 01 — Estruturas básicas em Java
+# List 01 — Java basics
 
-Primeiros programas em Java: condicionais, laços e métodos estáticos.
+First Java programs: conditionals, loops and static methods.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Sintaxe básica e `Scanner`
-- Condicionais (`if`/`else`) e laços
-- Métodos estáticos auxiliares
+- Basic syntax and `Scanner`
+- Conditionals (`if`/`else`) and loops
+- Static helper methods
 
-## Tecnologias
+## Technologies
 
 Java
 
-## Programas
+## Programs
 
 `MediaNotas` · `TabuadaInterativa` · `VerificacaoIdade` · `VerificacaoNumeros` · `VerificacaoNumerosPares`
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
-java -cp out <ClassePrincipal>
+java -cp out <MainClass>
 ```
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

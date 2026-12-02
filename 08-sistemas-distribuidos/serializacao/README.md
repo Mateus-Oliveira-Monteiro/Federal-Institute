@@ -1,8 +1,8 @@
-# Serialização — Protobuf, Avro e MessagePack
+# Serialization — Protobuf, Avro and MessagePack
 
-O projeto Maven está em [`exercicio_serializacao/`](exercicio_serializacao). A explicação completa das três tecnologias e de como executar está no [README do exercício](exercicio_serializacao/README.md).
+The Maven project is in [`exercicio_serializacao/`](exercicio_serializacao). The full explanation of the three technologies and how to run them is in the [exercise README](exercicio_serializacao/README.md).
 
-Os arquivos `person.protobuf`, `person.avro` e `person.msgpack` são as saídas binárias geradas para o mesmo objeto `Person`. Com eles dá para comparar o tamanho de cada formato.
+The files `person.protobuf`, `person.avro` and `person.msgpack` are the binary outputs generated for the same `Person` object, so you can compare the size of each format.
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

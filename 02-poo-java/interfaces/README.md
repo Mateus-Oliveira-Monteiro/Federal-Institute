@@ -1,13 +1,13 @@
-# Interfaces — Cálculo de áreas
+# Interfaces — Area calculation
 
-Exemplo mínimo de interface: formas geométricas que implementam `AreaCalculavel`.
+Minimal interface example: geometric shapes implementing `AreaCalculavel`.
 
-## Conceitos praticados
+## Concepts practiced
 
-- Definição e implementação de interfaces
-- Polimorfismo por interface
+- Defining and implementing interfaces
+- Polymorphism through interfaces
 
-## Tecnologias
+## Technologies
 
 Java
 
@@ -22,16 +22,16 @@ classDiagram
     }
 ```
 
-## Como executar
+## How to run
 
-Abra a pasta em uma IDE Java (IntelliJ IDEA, NetBeans ou Eclipse) e execute a classe que contém o método `main`.
+Open the folder in a Java IDE (IntelliJ IDEA, NetBeans or Eclipse) and run the class that contains the `main` method.
 
-Ou pelo terminal, a partir da pasta do projeto:
+Or from the terminal, inside the project folder:
 
 ```bash
 javac -d out $(find src -name "*.java")
-java -cp out <ClassePrincipal>
+java -cp out <MainClass>
 ```
 
 ---
-[⬅ Voltar para a área](../README.md) · [🏠 Início](../../README.md)
+[⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

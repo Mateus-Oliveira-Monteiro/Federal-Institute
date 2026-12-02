@@ -1,20 +1,20 @@
-# 01 · Fundamentos de programação (C e C#)
+# 01 · Programming fundamentals (C and C#)
 
-Primeiros passos em lógica de programação: vetores, matrizes, arquivos, funções e pequenos sistemas de cadastro em console.
+First steps in programming logic: arrays, matrices, files, functions and small console registration systems.
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 |---|---|---|
-| [Lista 01](lista-01-vetores-e-funcoes) | Vetores, funções e strings (12 exercícios) | C |
-| [Lista 02](lista-02-matrizes) | Operações com matrizes (11 exercícios) | C |
-| [Lista 03](lista-03-sistemas-com-structs) | 5 sistemas de cadastro com structs e listas | C# |
-| [Matrizes e arquivos](matrizes-e-arquivos) | Análise de temperaturas lidas de arquivo | C |
+| [List 01](lista-01-vetores-e-funcoes) | Arrays, functions and strings (12 exercises) | C |
+| [List 02](lista-02-matrizes) | Matrix operations (11 exercises) | C |
+| [List 03](lista-03-sistemas-com-structs) | 5 registration systems with structs and lists | C# |
+| [Matrices and files](matrizes-e-arquivos) | Temperature analysis read from a file | C |
 
-## Trilha de aprendizado
+## Learning path
 
 ```mermaid
 flowchart LR
-    A[Variáveis e<br/>condicionais] --> B[Laços] --> C[Vetores e<br/>funções] --> D[Matrizes] --> E[Arquivos] --> F[Structs e<br/>listas]
+    A[Variables and<br/>conditionals] --> B[Loops] --> C[Arrays and<br/>functions] --> D[Matrices] --> E[Files] --> F[Structs and<br/>lists]
 ```
 
 ---
-[🏠 Voltar ao início](../README.md)
+[🏠 Back to home](../README.md)
