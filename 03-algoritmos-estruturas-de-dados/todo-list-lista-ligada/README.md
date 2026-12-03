@@ -18,8 +18,6 @@ flowchart LR
     H((head)) --> A["Priority 1<br/>Study"] --> B["Priority 1<br/>Wash dishes"] --> C["Priority 3<br/>Read"] --> N((null))
 ```
 
-![Project screen](https://github.com/user-attachments/assets/8d6a9f44-e592-4e9d-b74b-aaefe2b23357)
-
 ## How to run
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.

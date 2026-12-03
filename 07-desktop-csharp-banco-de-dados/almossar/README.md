@@ -38,8 +38,11 @@ erDiagram
 
 ## Screens
 
-<img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/3bab975c-a210-49a9-9af4-87d6d8cb64d3" width="400"> <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/3d25faf3-500c-4b46-b918-ac4f2b92e18f" width="400">
-<img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/713c58cb-92de-4b47-875b-c63f5a23d8ec" width="400"> <img src="https://github.com/Mateus-Oliveira-Monteiro/AlMossar/assets/81173375/c3e10285-176b-41e6-8022-788233da6afb" width="400">
+| Login | New reservation |
+|:---:|:---:|
+| <img src="screenshots/01-login.png" width="400" alt="Login screen"> | <img src="screenshots/02-new-reservation.png" width="400" alt="New reservation tab"> |
+| **Search (list, remove, edit)** | **Edit reservation** |
+| <img src="screenshots/03-search.png" width="400" alt="Search tab with the reservations grid"> | <img src="screenshots/04-edit-reservation.png" width="400" alt="Edit reservation tab"> |
 
 ## How to run
 
