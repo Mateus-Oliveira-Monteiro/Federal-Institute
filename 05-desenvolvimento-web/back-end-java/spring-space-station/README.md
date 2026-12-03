@@ -20,7 +20,7 @@ This is a course project with the following mandatory requirements:
 
 The following **diagram** illustrates an example of how the entities might be structured:
 
-<img src="https://github.com/user-attachments/assets/2d700cba-265e-4059-90b2-89d098736ce0" width="500" height="500"/>
+<img src="DiagramaBD.jpg" width="500" alt="Database diagram: Estações, Users and Empresa"/>
 
 > Entities used in the example:
 > - `Estações` (stations): references both `User` and `Empresa`
