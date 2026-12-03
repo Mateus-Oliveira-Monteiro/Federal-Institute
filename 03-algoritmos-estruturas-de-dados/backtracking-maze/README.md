@@ -34,7 +34,7 @@ flowchart TD
 
 Open the `.sln` file in **Visual Studio** and run with `F5`, or from the terminal with `dotnet run` in the `.csproj` folder (.NET Framework projects require Visual Studio on Windows).
 
-> Original repository: [`Backtracking-Maze`](https://github.com/Mateus-Oliveira-Monteiro/Backtracking-Maze) (commit history preserved here via `git subtree`).
+> Originally developed in the `Backtracking-Maze` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -22,7 +22,7 @@ flowchart LR
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Original repository: [`ToDo-List`](https://github.com/Mateus-Oliveira-Monteiro/ToDo-List) (commit history preserved here via `git subtree`).
+> Originally developed in the `ToDo-List` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

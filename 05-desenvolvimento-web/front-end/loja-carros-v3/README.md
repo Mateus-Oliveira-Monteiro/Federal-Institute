@@ -15,7 +15,7 @@ HTML · CSS
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Original repository: [`loja-carros-3`](https://github.com/Mateus-Oliveira-Monteiro/loja-carros-3) (commit history preserved here via `git subtree`).
+> Originally developed in the `loja-carros-3` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

@@ -36,7 +36,7 @@ javac -d out $(find src -name "*.java")
 java -cp out MergeSort
 ```
 
-> Original repository: [`Merge-Sort`](https://github.com/Mateus-Oliveira-Monteiro/Merge-Sort) (commit history preserved here via `git subtree`).
+> Originally developed in the `Merge-Sort` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

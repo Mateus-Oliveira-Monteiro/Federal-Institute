@@ -53,7 +53,7 @@ erDiagram
 
 [Mateus Monteiro](https://github.com/Mateus-Oliveira-Monteiro) · [Leonardo de Paiva](https://github.com/LeonardoBrandao01)
 
-> Original repository: [`AlMossar`](https://github.com/Mateus-Oliveira-Monteiro/AlMossar) (commit history preserved here via `git subtree`).
+> Originally developed in the `AlMossar` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

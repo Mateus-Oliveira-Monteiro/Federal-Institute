@@ -46,7 +46,7 @@ javac -d out $(find src -name "*.java")
 java -cp out Abstract_Factory.Main
 ```
 
-> Original repository: [`Creational-Design-Patterns`](https://github.com/Mateus-Oliveira-Monteiro/Creational-Design-Patterns) (commit history preserved here via `git subtree`).
+> Originally developed in the `Creational-Design-Patterns` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

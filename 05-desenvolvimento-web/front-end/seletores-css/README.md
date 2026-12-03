@@ -15,7 +15,7 @@ HTML · CSS
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Original repository: [`seletores-css`](https://github.com/Mateus-Oliveira-Monteiro/seletores-css) (commit history preserved here via `git subtree`).
+> Originally developed in the `seletores-css` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

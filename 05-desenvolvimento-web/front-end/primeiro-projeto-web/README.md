@@ -16,7 +16,7 @@ HTML · CSS
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Original repository: [`Primeiro-projeto-web`](https://github.com/Mateus-Oliveira-Monteiro/Primeiro-projeto-web) (commit history preserved here via `git subtree`).
+> Originally developed in the `Primeiro-projeto-web` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

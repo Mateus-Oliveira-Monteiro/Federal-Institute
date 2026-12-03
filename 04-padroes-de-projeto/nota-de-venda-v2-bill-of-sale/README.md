@@ -22,7 +22,7 @@ javac -d out $(find src -name "*.java")
 java -cp out view.Main
 ```
 
-> Original repository: [`bill-of-sale`](https://github.com/Mateus-Oliveira-Monteiro/bill-of-sale) (commit history preserved here via `git subtree`).
+> Originally developed in the `bill-of-sale` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

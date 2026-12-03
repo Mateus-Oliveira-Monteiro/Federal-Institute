@@ -58,7 +58,7 @@ java -cp out estacao_espacial.TesteEstacao
 
 [Mateus Monteiro](https://github.com/Mateus-Oliveira-Monteiro) · [Endrio Emanuel](https://github.com/Dryzin)
 
-> Original repository: [`Space-Station`](https://github.com/Mateus-Oliveira-Monteiro/Space-Station) (commit history preserved here via `git subtree`).
+> Originally developed in the `Space-Station` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

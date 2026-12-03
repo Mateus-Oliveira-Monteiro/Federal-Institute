@@ -38,7 +38,7 @@ javac -d out $(find src -name "*.java")
 java -cp out Main
 ```
 
-> Original repository: [`Java-semaphore`](https://github.com/Mateus-Oliveira-Monteiro/Java-semaphore) (commit history preserved here via `git subtree`).
+> Originally developed in the `Java-semaphore` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

@@ -31,7 +31,7 @@ Open the folder in **Android Studio**, wait for the Gradle sync and run it on an
 
 [Mateus Monteiro](https://github.com/Mateus-Oliveira-Monteiro) · Arielce Júnior · [Endrio Emanuel](https://github.com/Dryzin) · [Leonardo Brandão](https://github.com/LeonardoBrandao01) · Rafael Rabelo
 
-> Original repository: [`U_train_v1`](https://github.com/Mateus-Oliveira-Monteiro/U_train_v1) (commit history preserved here via `git subtree`).
+> Originally developed in the `U_train_v1` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

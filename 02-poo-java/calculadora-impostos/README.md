@@ -22,7 +22,7 @@ javac -d out $(find src -name "*.java")
 java -cp out Program
 ```
 
-> Original repository: [`Calculadora-Impostos`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora-Impostos) (commit history preserved here via `git subtree`).
+> Originally developed in the `Calculadora-Impostos` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

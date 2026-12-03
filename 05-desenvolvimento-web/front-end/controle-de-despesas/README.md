@@ -16,7 +16,7 @@ JavaScript · HTML · CSS
 
 Open `index.html` in your browser, or use the VS Code **Live Server** extension for automatic reload.
 
-> Original repository: [`Calculadora_despesas`](https://github.com/Mateus-Oliveira-Monteiro/Calculadora_despesas) (commit history preserved here via `git subtree`).
+> Originally developed in the `Calculadora_despesas` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

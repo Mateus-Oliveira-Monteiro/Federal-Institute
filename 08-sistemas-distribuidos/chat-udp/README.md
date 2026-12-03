@@ -24,7 +24,7 @@ javac -d out $(find src -name "*.java")
 java -cp out br.edu.ifsuldeminas.sd.chat.client.ChatGUI
 ```
 
-> Original repository: [`UDP_Chat`](https://github.com/Mateus-Oliveira-Monteiro/UDP_Chat) (commit history preserved here via `git subtree`).
+> Originally developed in the `UDP_Chat` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

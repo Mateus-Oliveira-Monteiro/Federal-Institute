@@ -19,7 +19,7 @@ flutter pub get
 flutter run
 ```
 
-> Original repository: [`Estudo-Flutter`](https://github.com/Mateus-Oliveira-Monteiro/Estudo-Flutter) (commit history preserved here via `git subtree`).
+> Originally developed in the `Estudo-Flutter` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

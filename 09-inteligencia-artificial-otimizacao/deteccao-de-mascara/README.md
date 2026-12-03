@@ -29,7 +29,7 @@ npx serve .
 
 Open the address shown and allow camera access.
 
-> Original repository: [`mask-detection-IA`](https://github.com/Mateus-Oliveira-Monteiro/mask-detection-IA) (commit history preserved here via `git subtree`).
+> Originally developed in the `mask-detection-IA` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

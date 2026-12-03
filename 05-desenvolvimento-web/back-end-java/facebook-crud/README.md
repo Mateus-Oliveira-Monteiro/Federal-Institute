@@ -32,7 +32,7 @@ flowchart LR
 3. Set the user and password in the connection factory.
 4. Run it on **Apache Tomcat 10+** and open `http://localhost:8080/<project>`.
 
-> Original repository: [`Facebook-CRUD`](https://github.com/Mateus-Oliveira-Monteiro/Facebook-CRUD) (commit history preserved here via `git subtree`).
+> Originally developed in the `Facebook-CRUD` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

@@ -20,7 +20,7 @@ npm install
 npm run dev
 ```
 
-> Original repository: [`react-eloy`](https://github.com/Mateus-Oliveira-Monteiro/react-eloy) (commit history preserved here via `git subtree`).
+> Originally developed in the `react-eloy` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../../README.md) · [🏠 Home](../../../README.md)

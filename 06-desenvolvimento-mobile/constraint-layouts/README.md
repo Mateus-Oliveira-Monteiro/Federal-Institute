@@ -15,7 +15,7 @@ Java · Android SDK
 
 Open the folder in **Android Studio**, wait for the Gradle sync and run it on an emulator or device (`Run ▶`).
 
-> Original repository: [`Constraint_Layouts`](https://github.com/Mateus-Oliveira-Monteiro/Constraint_Layouts) (commit history preserved here via `git subtree`).
+> Originally developed in the `Constraint_Layouts` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

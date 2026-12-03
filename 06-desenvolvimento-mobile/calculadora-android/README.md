@@ -17,7 +17,7 @@ Java · Android SDK · exp4j
 
 Open the folder in **Android Studio**, wait for the Gradle sync and run it on an emulator or device (`Run ▶`).
 
-> Original repository: [`calculadora_android`](https://github.com/Mateus-Oliveira-Monteiro/calculadora_android) (commit history preserved here via `git subtree`).
+> Originally developed in the `calculadora_android` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)

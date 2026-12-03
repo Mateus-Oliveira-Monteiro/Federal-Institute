@@ -23,7 +23,7 @@ javac -d out $(find src -name "*.java")
 java -cp out view.Main
 ```
 
-> Original repository: [`nota-de-venda`](https://github.com/Mateus-Oliveira-Monteiro/nota-de-venda) (commit history preserved here via `git subtree`).
+> Originally developed in the `nota-de-venda` repository and merged here with its full commit history (`git subtree`).
 
 ---
 [⬅ Back to area](../README.md) · [🏠 Home](../../README.md)
